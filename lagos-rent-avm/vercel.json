@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "site/dist",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/lagos-rent-avm.html"
+    }
+  ]
+}

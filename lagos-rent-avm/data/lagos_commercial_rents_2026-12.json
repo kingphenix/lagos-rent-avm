@@ -1,0 +1,730 @@
+{
+ "areas": {
+  "lekki": {
+   "shop": {
+    "v": 500,
+    "lo": 333,
+    "hi": 666,
+    "src": "published",
+    "by": "Ownkey, Lagos commercial districts guide, Q2 2026 (USD per sqm per month)",
+    "u": "https://ownkey.com/ng/blog/lagos-commercial-districts-guide",
+    "d": "Jun 2026",
+    "note": "Lekki Phase 1 boutique retail, side street to prime frontage"
+   },
+   "office": {
+    "v": 500,
+    "lo": 333,
+    "hi": 666,
+    "src": "published",
+    "by": "Ownkey, Lagos commercial districts guide, Q2 2026 (USD per sqm per month)",
+    "u": "https://ownkey.com/ng/blog/lagos-commercial-districts-guide",
+    "d": "Jun 2026",
+    "note": "Lekki Phase 1, side street to prime frontage"
+   }
+  },
+  "ajah": {
+   "shop": {
+    "v": 246,
+    "lo": 148,
+    "hi": 407,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 246,
+    "lo": 148,
+    "hi": 407,
+    "src": "estimated"
+   }
+  },
+  "lekki-ibeju": {
+   "shop": {
+    "v": 168,
+    "lo": 101,
+    "hi": 277,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 168,
+    "lo": 101,
+    "hi": 277,
+    "src": "estimated"
+   }
+  },
+  "ibeju": {
+   "shop": {
+    "v": 175,
+    "lo": 105,
+    "hi": 288,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 175,
+    "lo": 105,
+    "hi": 288,
+    "src": "estimated"
+   }
+  },
+  "epe": {
+   "shop": {
+    "v": 135,
+    "lo": 81,
+    "hi": 223,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 135,
+    "lo": 81,
+    "hi": 223,
+    "src": "estimated"
+   }
+  },
+  "ikoyi": {
+   "shop": {
+    "v": 943,
+    "lo": 566,
+    "hi": 1556,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 972,
+    "lo": 833,
+    "hi": 1110,
+    "src": "published",
+    "by": "Fortren & Company via Nigeria Housing Market, Lagos office rents 2026 (USD per sqm per year)",
+    "u": "https://www.nigeriahousingmarket.com/news/lagos-grade-a-plus-office-rents-hit-800-per-sqm-2026",
+    "d": "Dec 2026",
+    "note": "Grade A+ offices, Ikoyi and Victoria Island"
+   }
+  },
+  "victoria-island": {
+   "shop": {
+    "v": 650,
+    "lo": 390,
+    "hi": 1072,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 791,
+    "lo": 583,
+    "hi": 999,
+    "src": "published",
+    "by": "Ownkey, Lagos commercial districts guide, Q2 2026 (USD per sqm per month)",
+    "u": "https://ownkey.com/ng/blog/lagos-commercial-districts-guide",
+    "d": "Jun 2026",
+    "note": "Grade A offices"
+   }
+  },
+  "eko-atlantic-city": {
+   "shop": {
+    "v": 1039,
+    "lo": 624,
+    "hi": 1715,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 1039,
+    "lo": 624,
+    "hi": 1715,
+    "src": "estimated"
+   }
+  },
+  "lagos-island": {
+   "shop": {
+    "v": 409,
+    "lo": 245,
+    "hi": 675,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 409,
+    "lo": 245,
+    "hi": 675,
+    "src": "estimated"
+   }
+  },
+  "ikeja": {
+   "shop": {
+    "v": 358,
+    "lo": 250,
+    "hi": 466,
+    "src": "published",
+    "by": "Ownkey, Lagos commercial districts guide, Q2 2026 (USD per sqm per month)",
+    "u": "https://ownkey.com/ng/blog/lagos-commercial-districts-guide",
+    "d": "Jun 2026",
+    "note": "Allen Avenue and GRA retail"
+   },
+   "office": {
+    "v": 358,
+    "lo": 250,
+    "hi": 466,
+    "src": "published",
+    "by": "Ownkey, Lagos commercial districts guide, Q2 2026 (USD per sqm per month)",
+    "u": "https://ownkey.com/ng/blog/lagos-commercial-districts-guide",
+    "d": "Jun 2026",
+    "note": "Allen Avenue and GRA"
+   }
+  },
+  "maryland": {
+   "shop": {
+    "v": 460,
+    "lo": 276,
+    "hi": 759,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 460,
+    "lo": 276,
+    "hi": 759,
+    "src": "estimated"
+   }
+  },
+  "ojodu": {
+   "shop": {
+    "v": 210,
+    "lo": 126,
+    "hi": 346,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 210,
+    "lo": 126,
+    "hi": 346,
+    "src": "estimated"
+   }
+  },
+  "isheri-north": {
+   "shop": {
+    "v": 282,
+    "lo": 169,
+    "hi": 465,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 282,
+    "lo": 169,
+    "hi": 465,
+    "src": "estimated"
+   }
+  },
+  "isheri": {
+   "shop": {
+    "v": 203,
+    "lo": 122,
+    "hi": 335,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 203,
+    "lo": 122,
+    "hi": 335,
+    "src": "estimated"
+   }
+  },
+  "magodo": {
+   "shop": {
+    "v": 329,
+    "lo": 197,
+    "hi": 542,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 329,
+    "lo": 197,
+    "hi": 542,
+    "src": "estimated"
+   }
+  },
+  "gbagada": {
+   "shop": {
+    "v": 305,
+    "lo": 183,
+    "hi": 503,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 305,
+    "lo": 183,
+    "hi": 503,
+    "src": "estimated"
+   }
+  },
+  "ogudu": {
+   "shop": {
+    "v": 415,
+    "lo": 249,
+    "hi": 685,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 415,
+    "lo": 249,
+    "hi": 685,
+    "src": "estimated"
+   }
+  },
+  "ketu": {
+   "shop": {
+    "v": 207,
+    "lo": 124,
+    "hi": 341,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 207,
+    "lo": 124,
+    "hi": 341,
+    "src": "estimated"
+   }
+  },
+  "kosofe": {
+   "shop": {
+    "v": 148,
+    "lo": 89,
+    "hi": 244,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 148,
+    "lo": 89,
+    "hi": 244,
+    "src": "estimated"
+   }
+  },
+  "ojota": {
+   "shop": {
+    "v": 246,
+    "lo": 147,
+    "hi": 405,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 246,
+    "lo": 147,
+    "hi": 405,
+    "src": "estimated"
+   }
+  },
+  "yaba": {
+   "shop": {
+    "v": 226,
+    "lo": 135,
+    "hi": 372,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 226,
+    "lo": 135,
+    "hi": 372,
+    "src": "estimated"
+   }
+  },
+  "surulere": {
+   "shop": {
+    "v": 258,
+    "lo": 155,
+    "hi": 425,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 258,
+    "lo": 155,
+    "hi": 425,
+    "src": "estimated"
+   }
+  },
+  "shomolu": {
+   "shop": {
+    "v": 179,
+    "lo": 107,
+    "hi": 295,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 179,
+    "lo": 107,
+    "hi": 295,
+    "src": "estimated"
+   }
+  },
+  "ilupeju": {
+   "shop": {
+    "v": 255,
+    "lo": 153,
+    "hi": 421,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 255,
+    "lo": 153,
+    "hi": 421,
+    "src": "estimated"
+   }
+  },
+  "mushin": {
+   "shop": {
+    "v": 172,
+    "lo": 103,
+    "hi": 283,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 172,
+    "lo": 103,
+    "hi": 283,
+    "src": "estimated"
+   }
+  },
+  "ijesha": {
+   "shop": {
+    "v": 226,
+    "lo": 135,
+    "hi": 372,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 226,
+    "lo": 135,
+    "hi": 372,
+    "src": "estimated"
+   }
+  },
+  "iganmu": {
+   "shop": {
+    "v": 226,
+    "lo": 135,
+    "hi": 372,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 226,
+    "lo": 135,
+    "hi": 372,
+    "src": "estimated"
+   }
+  },
+  "orile": {
+   "shop": {
+    "v": 226,
+    "lo": 135,
+    "hi": 372,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 226,
+    "lo": 135,
+    "hi": 372,
+    "src": "estimated"
+   }
+  },
+  "isolo": {
+   "shop": {
+    "v": 200,
+    "lo": 120,
+    "hi": 330,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 200,
+    "lo": 120,
+    "hi": 330,
+    "src": "estimated"
+   }
+  },
+  "amuwo-odofin": {
+   "shop": {
+    "v": 238,
+    "lo": 143,
+    "hi": 392,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 238,
+    "lo": 143,
+    "hi": 392,
+    "src": "estimated"
+   }
+  },
+  "ejigbo": {
+   "shop": {
+    "v": 219,
+    "lo": 132,
+    "hi": 362,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 219,
+    "lo": 132,
+    "hi": 362,
+    "src": "estimated"
+   }
+  },
+  "oshodi": {
+   "shop": {
+    "v": 219,
+    "lo": 132,
+    "hi": 362,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 219,
+    "lo": 132,
+    "hi": 362,
+    "src": "estimated"
+   }
+  },
+  "agege": {
+   "shop": {
+    "v": 168,
+    "lo": 101,
+    "hi": 277,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 168,
+    "lo": 101,
+    "hi": 277,
+    "src": "estimated"
+   }
+  },
+  "ipaja": {
+   "shop": {
+    "v": 115,
+    "lo": 69,
+    "hi": 190,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 115,
+    "lo": 69,
+    "hi": 190,
+    "src": "estimated"
+   }
+  },
+  "alimosho": {
+   "shop": {
+    "v": 164,
+    "lo": 98,
+    "hi": 270,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 164,
+    "lo": 98,
+    "hi": 270,
+    "src": "estimated"
+   }
+  },
+  "ikotun": {
+   "shop": {
+    "v": 125,
+    "lo": 75,
+    "hi": 207,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 125,
+    "lo": 75,
+    "hi": 207,
+    "src": "estimated"
+   }
+  },
+  "ifako-ijaiye": {
+   "shop": {
+    "v": 160,
+    "lo": 96,
+    "hi": 264,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 160,
+    "lo": 96,
+    "hi": 264,
+    "src": "estimated"
+   }
+  },
+  "ayobo": {
+   "shop": {
+    "v": 116,
+    "lo": 70,
+    "hi": 191,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 116,
+    "lo": 70,
+    "hi": 191,
+    "src": "estimated"
+   }
+  },
+  "idimu": {
+   "shop": {
+    "v": 134,
+    "lo": 80,
+    "hi": 220,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 134,
+    "lo": 80,
+    "hi": 220,
+    "src": "estimated"
+   }
+  },
+  "egbe": {
+   "shop": {
+    "v": 160,
+    "lo": 96,
+    "hi": 264,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 160,
+    "lo": 96,
+    "hi": 264,
+    "src": "estimated"
+   }
+  },
+  "ijaiye": {
+   "shop": {
+    "v": 160,
+    "lo": 96,
+    "hi": 264,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 160,
+    "lo": 96,
+    "hi": 264,
+    "src": "estimated"
+   }
+  },
+  "oke-odo": {
+   "shop": {
+    "v": 160,
+    "lo": 96,
+    "hi": 264,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 160,
+    "lo": 96,
+    "hi": 264,
+    "src": "estimated"
+   }
+  },
+  "ikorodu": {
+   "shop": {
+    "v": 99,
+    "lo": 60,
+    "hi": 164,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 99,
+    "lo": 60,
+    "hi": 164,
+    "src": "estimated"
+   }
+  },
+  "ijede": {
+   "shop": {
+    "v": 99,
+    "lo": 60,
+    "hi": 164,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 99,
+    "lo": 60,
+    "hi": 164,
+    "src": "estimated"
+   }
+  },
+  "apapa": {
+   "shop": {
+    "v": 285,
+    "lo": 171,
+    "hi": 471,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 285,
+    "lo": 171,
+    "hi": 471,
+    "src": "estimated"
+   }
+  },
+  "ojo": {
+   "shop": {
+    "v": 157,
+    "lo": 94,
+    "hi": 259,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 157,
+    "lo": 94,
+    "hi": 259,
+    "src": "estimated"
+   }
+  },
+  "badagry": {
+   "shop": {
+    "v": 82,
+    "lo": 49,
+    "hi": 135,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 82,
+    "lo": 49,
+    "hi": 135,
+    "src": "estimated"
+   }
+  },
+  "agbara-igbesa": {
+   "shop": {
+    "v": 90,
+    "lo": 54,
+    "hi": 149,
+    "src": "estimated"
+   },
+   "office": {
+    "v": 90,
+    "lo": 54,
+    "hi": 149,
+    "src": "estimated"
+   }
+  }
+ },
+ "fx": 1387.89,
+ "fxd": "26 Nov 2026 (NFEM)",
+ "fit": [
+  4.2705,
+  0.5719,
+  0.35
+ ],
+ "src": [
+  {
+   "n": "Ownkey, Lagos commercial districts guide, Q2 2026 (USD per sqm per month)",
+   "u": "https://ownkey.com/ng/blog/lagos-commercial-districts-guide",
+   "d": "Jun 2026"
+  },
+  {
+   "n": "Fortren & Company via Nigeria Housing Market, Lagos office rents 2026 (USD per sqm per year)",
+   "u": "https://www.nigeriahousingmarket.com/news/lagos-grade-a-plus-office-rents-hit-800-per-sqm-2026",
+   "d": "Dec 2026"
+  },
+  {
+   "n": "Within Nigeria, shop and office rent 2026, from Nigeria Property Centre listings",
+   "u": "https://www.withinnigeria.com/2026/10/24/shop-and-office-rent-in-nigeria-2026-prices-by-city/",
+   "d": "Oct 2026"
+  }
+ ],
+ "lagos": {
+  "allMedian": 17,
+  "ikejaShopAvg": 10.4,
+  "lekkiShopAvg": 8.0,
+  "officeAvg": 18
+ }
+}

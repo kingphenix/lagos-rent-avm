@@ -1,0 +1,5 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();const html=fs.readFileSync('lagos-rent-avm.html','utf8');
+const p=await b.newPage({viewport:{width:390,height:900}});await p.route('**/*',r=>{const u=r.request().url();if(u.startsWith('http://x.test/'))return r.fulfill({body:'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>'+html+'</body></html>',contentType:'text/html'});r.abort()});
+for(const h of ['value','listings']){await p.goto('http://x.test/#'+h);await p.waitForTimeout(400);if(h==='listings'){await p.evaluate(()=>document.getElementById('lsForm').hidden=false)}
+console.log(h,await p.evaluate(()=>{const W=innerWidth;return [document.documentElement.scrollWidth-W,[...document.querySelectorAll('main:not([hidden]) *')].filter(e=>e.getBoundingClientRect().right>W+1).slice(0,6).map(e=>e.tagName+'#'+e.id+'.'+e.className+' '+Math.round(e.getBoundingClientRect().right))]}))}
+await b.close()})();

@@ -1,0 +1,10 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();
+const html=fs.readFileSync('lagos-rent-avm.html','utf8');const model=fs.readFileSync('avm_model.json','utf8');
+const p=await b.newPage({viewport:{width:1280,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+await p.route('**/*',r=>{const u=r.request().url();if(u.endsWith('/avm_model.json'))return r.fulfill({body:model,contentType:'application/json'});if(u.startsWith('http://x.test/'))return r.fulfill({body:'<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>'+html+'</body></html>',contentType:'text/html'});r.abort()});
+await p.goto('http://x.test/#value');await p.waitForTimeout(1500);
+await p.evaluate(()=>document.querySelector('.tick a[data-n="Yaba"]').click());await p.waitForTimeout(800);
+console.log(await p.inputValue('#q'),await p.textContent('#rHead'),await p.textContent('#basis'));
+await p.click('#purpose [data-v="mortgage"]');await p.waitForTimeout(500);
+console.log(await p.evaluate(()=>{const c=document.querySelector('#purpose .cap'),on=document.querySelector('#purpose [aria-pressed=true]');return [c.style.transform,on.offsetLeft,c.style.width,on.offsetWidth]}),errs);
+await b.close()})();

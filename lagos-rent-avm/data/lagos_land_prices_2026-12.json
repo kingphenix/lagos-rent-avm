@@ -1,0 +1,344 @@
+{
+ "note": "Land price per sqm, ₦ million. \"published\" = figure from the named source; \"estimated\" = log-log fit of published area figures on NPC median house price (Oct 2026), range ×0.6–1.65; \"zone\" = zone median of estimates, range ×0.5–2.",
+ "fit": {
+  "a": -7.8674,
+  "b": 1.2085,
+  "n": 6
+ },
+ "areas": {
+  "lekki": {
+   "v": 0.513,
+   "lo": 0.308,
+   "hi": 0.847,
+   "src": "estimated"
+  },
+  "ajah": {
+   "v": 0.35,
+   "src": "published",
+   "by": "Nigeria Housing Market, Lagos property prices (Jan 2026)",
+   "url": "https://www.nigeriahousingmarket.com/lagos/property-prices",
+   "date": "Jan 2026"
+  },
+  "lekki-ibeju": {
+   "v": 0.12,
+   "src": "published",
+   "by": "Nigeria Housing Market, Lagos property prices (Jan 2026)",
+   "url": "https://www.nigeriahousingmarket.com/lagos/property-prices",
+   "date": "Jan 2026"
+  },
+  "ibeju": {
+   "v": 0.087,
+   "lo": 0.052,
+   "hi": 0.143,
+   "src": "estimated"
+  },
+  "epe": {
+   "v": 0.045,
+   "src": "published",
+   "by": "Nigeria Housing Market, Lagos property prices (Jan 2026)",
+   "url": "https://www.nigeriahousingmarket.com/lagos/property-prices",
+   "date": "Jan 2026"
+  },
+  "ikoyi": {
+   "v": 2.45,
+   "src": "published",
+   "by": "Lagos Realty, Lagos Island Residential Market Report 2026 (via Africa Housing News, Aug 2026)",
+   "url": "https://www.africahousingnews.com/lagos-land-boom-ikoyi-hits-%E2%82%A62-5m-per-square-metre-in-2026/",
+   "date": "Aug 2026"
+  },
+  "victoria-island": {
+   "v": 2.1,
+   "src": "published",
+   "by": "Lagos Realty, Lagos Island Residential Market Report 2026 (via Africa Housing News, Aug 2026)",
+   "url": "https://www.africahousingnews.com/lagos-land-boom-ikoyi-hits-%E2%82%A62-5m-per-square-metre-in-2026/",
+   "date": "Aug 2026"
+  },
+  "eko-atlantic-city": {
+   "v": 1.636,
+   "lo": 0.982,
+   "hi": 2.7,
+   "src": "estimated"
+  },
+  "lagos-island": {
+   "v": 0.365,
+   "lo": 0.219,
+   "hi": 0.603,
+   "src": "estimated"
+  },
+  "ikeja": {
+   "v": 0.644,
+   "lo": 0.387,
+   "hi": 1.063,
+   "src": "estimated"
+  },
+  "maryland": {
+   "v": 0.443,
+   "lo": 0.266,
+   "hi": 0.731,
+   "src": "estimated"
+  },
+  "ojodu": {
+   "v": 0.334,
+   "lo": 0.201,
+   "hi": 0.552,
+   "src": "estimated"
+  },
+  "isheri-north": {
+   "v": 0.257,
+   "lo": 0.154,
+   "hi": 0.423,
+   "src": "estimated"
+  },
+  "isheri": {
+   "v": 0.232,
+   "lo": 0.139,
+   "hi": 0.383,
+   "src": "estimated"
+  },
+  "magodo": {
+   "v": 0.608,
+   "lo": 0.365,
+   "hi": 1.003,
+   "src": "estimated"
+  },
+  "gbagada": {
+   "v": 0.432,
+   "lo": 0.259,
+   "hi": 0.713,
+   "src": "estimated"
+  },
+  "ogudu": {
+   "v": 0.609,
+   "lo": 0.366,
+   "hi": 1.006,
+   "src": "estimated"
+  },
+  "ketu": {
+   "v": 0.214,
+   "lo": 0.128,
+   "hi": 0.353,
+   "src": "estimated"
+  },
+  "kosofe": {
+   "v": 0.277,
+   "lo": 0.166,
+   "hi": 0.456,
+   "src": "estimated"
+  },
+  "ojota": {
+   "v": 0.265,
+   "lo": 0.159,
+   "hi": 0.437,
+   "src": "estimated"
+  },
+  "yaba": {
+   "v": 0.325,
+   "lo": 0.195,
+   "hi": 0.536,
+   "src": "estimated"
+  },
+  "surulere": {
+   "v": 0.428,
+   "lo": 0.257,
+   "hi": 0.705,
+   "src": "estimated"
+  },
+  "shomolu": {
+   "v": 0.334,
+   "lo": 0.2,
+   "hi": 0.551,
+   "src": "estimated"
+  },
+  "ilupeju": {
+   "v": 0.539,
+   "lo": 0.324,
+   "hi": 0.89,
+   "src": "estimated"
+  },
+  "isolo": {
+   "v": 0.278,
+   "lo": 0.167,
+   "hi": 0.458,
+   "src": "estimated"
+  },
+  "amuwo-odofin": {
+   "v": 0.413,
+   "lo": 0.248,
+   "hi": 0.681,
+   "src": "estimated"
+  },
+  "agege": {
+   "v": 0.273,
+   "lo": 0.164,
+   "hi": 0.45,
+   "src": "estimated"
+  },
+  "ipaja": {
+   "v": 0.128,
+   "lo": 0.077,
+   "hi": 0.211,
+   "src": "estimated"
+  },
+  "alimosho": {
+   "v": 0.198,
+   "lo": 0.119,
+   "hi": 0.326,
+   "src": "estimated"
+  },
+  "ikotun": {
+   "v": 0.114,
+   "lo": 0.068,
+   "hi": 0.188,
+   "src": "estimated"
+  },
+  "ifako-ijaiye": {
+   "v": 0.137,
+   "lo": 0.082,
+   "hi": 0.226,
+   "src": "estimated"
+  },
+  "ayobo": {
+   "v": 0.094,
+   "lo": 0.056,
+   "hi": 0.155,
+   "src": "estimated"
+  },
+  "idimu": {
+   "v": 0.125,
+   "lo": 0.075,
+   "hi": 0.207,
+   "src": "estimated"
+  },
+  "ikorodu": {
+   "v": 0.025,
+   "src": "published",
+   "by": "Nigeria Housing Market, Lagos property prices (Jan 2026)",
+   "url": "https://www.nigeriahousingmarket.com/lagos/property-prices",
+   "date": "Jan 2026"
+  },
+  "apapa": {
+   "v": 0.653,
+   "lo": 0.392,
+   "hi": 1.078,
+   "src": "estimated"
+  },
+  "ojo": {
+   "v": 0.131,
+   "lo": 0.079,
+   "hi": 0.216,
+   "src": "estimated"
+  },
+  "badagry": {
+   "v": 0.023,
+   "lo": 0.014,
+   "hi": 0.037,
+   "src": "estimated"
+  },
+  "agbara-igbesa": {
+   "v": 0.035,
+   "lo": 0.021,
+   "hi": 0.057,
+   "src": "estimated"
+  },
+  "mushin": {
+   "v": 0.381,
+   "lo": 0.191,
+   "hi": 0.762,
+   "src": "zone"
+  },
+  "ijesha": {
+   "v": 0.381,
+   "lo": 0.191,
+   "hi": 0.762,
+   "src": "zone"
+  },
+  "iganmu": {
+   "v": 0.381,
+   "lo": 0.191,
+   "hi": 0.762,
+   "src": "zone"
+  },
+  "orile": {
+   "v": 0.381,
+   "lo": 0.191,
+   "hi": 0.762,
+   "src": "zone"
+  },
+  "ejigbo": {
+   "v": 0.346,
+   "lo": 0.173,
+   "hi": 0.691,
+   "src": "zone"
+  },
+  "oshodi": {
+   "v": 0.346,
+   "lo": 0.173,
+   "hi": 0.692,
+   "src": "zone"
+  },
+  "egbe": {
+   "v": 0.128,
+   "lo": 0.064,
+   "hi": 0.256,
+   "src": "zone"
+  },
+  "ijaiye": {
+   "v": 0.128,
+   "lo": 0.064,
+   "hi": 0.256,
+   "src": "zone"
+  },
+  "oke-odo": {
+   "v": 0.128,
+   "lo": 0.064,
+   "hi": 0.256,
+   "src": "zone"
+  },
+  "ijede": {
+   "v": 0.025,
+   "lo": 0.013,
+   "hi": 0.05,
+   "src": "zone"
+  }
+ },
+ "places": {
+  "Banana Island": {
+   "v": 3.2,
+   "by": "Nigeria Housing Market, Lagos property prices (Jan 2026)",
+   "url": "https://www.nigeriahousingmarket.com/lagos/property-prices",
+   "date": "Jan 2026"
+  },
+  "Old Ikoyi": {
+   "v": 1.8,
+   "by": "Nigeria Housing Market, Lagos property prices (Jan 2026)",
+   "url": "https://www.nigeriahousingmarket.com/lagos/property-prices",
+   "date": "Jan 2026"
+  },
+  "Lekki Phase 1": {
+   "v": 1.5,
+   "by": "Lagos Realty, Lagos Island Residential Market Report 2026 (via Africa Housing News, Aug 2026)",
+   "url": "https://www.africahousingnews.com/lagos-land-boom-ikoyi-hits-%E2%82%A62-5m-per-square-metre-in-2026/",
+   "date": "Aug 2026"
+  },
+  "Ikate": {
+   "v": 0.955,
+   "by": "Lagos Realty, Lagos Island Residential Market Report 2026 (via Africa Housing News, Aug 2026)",
+   "url": "https://www.africahousingnews.com/lagos-land-boom-ikoyi-hits-%E2%82%A62-5m-per-square-metre-in-2026/",
+   "date": "Aug 2026"
+  },
+  "Victoria Garden City (VGC)": {
+   "v": 0.35,
+   "by": "Nigeria Housing Market, Lagos property prices (Jan 2026)",
+   "url": "https://www.nigeriahousingmarket.com/lagos/property-prices",
+   "date": "Jan 2026"
+  }
+ },
+ "subPrem": {
+  "Banana Island": {
+   "pct": 25,
+   "why": "Published 2026 asking-rent ranges put Banana Island about 25% above the rest of Ikoyi (2-bed ₦30–40m vs ₦20.5–35m; 3-bed ₦40–60m vs ₦30–49.5m), and its land at ₦3.2m/sqm against an Ikoyi average of ₦2.45m.",
+   "src": "Mushrooms, Complete guide to renting in Ikoyi (updated 30 Nov 2026)",
+   "url": "https://mushrooms.ng/blog/complete-guide-renting-ikoyi-2026"
+  }
+ }
+}

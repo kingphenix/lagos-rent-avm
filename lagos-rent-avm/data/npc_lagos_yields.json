@@ -1,0 +1,13 @@
+{
+ "zone_yield": {
+  "Alimosho-Agege": 0.014,
+  "Central mainland": 0.0196,
+  "Ikeja": 0.0293,
+  "Ikorodu": 0.0188,
+  "Ikoyi-VI": 0.0407,
+  "Kosofe": 0.0218,
+  "Lekki-Epe corridor": 0.0295,
+  "Oshodi-Isolo": 0.0158
+ },
+ "lagos_yield": 0.0204
+}

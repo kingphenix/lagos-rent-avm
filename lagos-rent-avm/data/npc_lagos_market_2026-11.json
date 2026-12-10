@@ -1,0 +1,2312 @@
+{
+ "source": "Nigeria Property Centre Market Data (CC BY 4.0): Demand vs Supply 28 Oct-26 Nov 2026, Rent/House Price Index m/m Oct 2026, Diaspora Demand Index Q3 2026, Affordability Gap Q3 2026, Time to Let and Sell Index Q3 2026",
+ "collected": "2026-11-27",
+ "lagos": {
+  "rent": 13.1,
+  "sale": 321.2,
+  "rent_mom": -0.1,
+  "sale_mom": 0.9,
+  "rl": 36312,
+  "sl": 59647,
+  "demand": {
+   "searches": 524617,
+   "spl": 4.8,
+   "spl_rent": {
+    "v": 10.2,
+    "searches": 366405,
+    "listings": 36115,
+    "index": 86
+   },
+   "nothing_rent": {
+    "pct": 11.6,
+    "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+   },
+   "budget_rent": {
+    "gap": -68,
+    "budget": "₦4.1M",
+    "asking": "₦13M",
+    "within": 19
+   },
+   "enq_rent": 114,
+   "spl_sale": {
+    "v": 2.1,
+    "searches": 158212,
+    "listings": 73970,
+    "index": 75
+   },
+   "nothing_sale": {
+    "pct": 7.1,
+    "mostly": "Mostly 3 bedroom · ₦2M to ₦3M"
+   },
+   "budget_sale": {
+    "gap": -52,
+    "budget": "₦169.1M",
+    "asking": "₦350M",
+    "within": 23
+   },
+   "enq_sale": 23,
+   "beds": {
+    "1": 19.6,
+    "2": 15,
+    "3": 2.2,
+    "4": -18.2,
+    "5": -18.8
+   },
+   "furnished": [
+    2,
+    14.9
+   ],
+   "serviced": [
+    1.5,
+    38.6
+   ]
+  },
+  "let_days": 28,
+  "sell_days": 94,
+  "diaspora": 6.2,
+  "yld": 0.0397
+ },
+ "areas": {
+  "lekki": {
+   "demand": {
+    "searches": 127731,
+    "spl": 2.5,
+    "spl_rent": {
+     "v": 5.1,
+     "searches": 89931,
+     "listings": 17656,
+     "index": 43
+    },
+    "nothing_rent": {
+     "pct": 8.2,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -49,
+     "budget": "₦6.1M",
+     "asking": "₦12M",
+     "within": 22
+    },
+    "enq_rent": 85,
+    "spl_sale": {
+     "v": 1.1,
+     "searches": 37800,
+     "listings": 34216,
+     "index": 39
+    },
+    "nothing_sale": {
+     "pct": 5.3,
+     "mostly": "Mostly 3 bedroom · ₦20M to ₦30M"
+    },
+    "budget_sale": {
+     "gap": -36,
+     "budget": "₦223.8M",
+     "asking": "₦350M",
+     "within": 29
+    },
+    "enq_sale": 14,
+    "beds": {
+     "1": 16.5,
+     "2": 9.5,
+     "3": 6,
+     "4": -11.1,
+     "5": -21
+    },
+    "furnished": [
+     2.1,
+     13.3
+    ],
+    "serviced": [
+     2,
+     43.7
+    ]
+   },
+   "rent_mom": -0.7,
+   "sale_mom": 0.2
+  },
+  "ikoyi": {
+   "demand": {
+    "searches": 28401,
+    "spl": 2.7,
+    "spl_rent": {
+     "v": 2.8,
+     "searches": 14605,
+     "listings": 5157,
+     "index": 24
+    },
+    "nothing_rent": {
+     "pct": 5.1,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -43,
+     "budget": "₦28.6M",
+     "asking": "₦50M",
+     "within": 16
+    },
+    "enq_rent": 53,
+    "spl_sale": {
+     "v": 2.5,
+     "searches": 13796,
+     "listings": 5487,
+     "index": 88
+    },
+    "nothing_sale": {
+     "pct": 3.9,
+     "mostly": "Mostly 3 bedroom · ₦100M to ₦150M"
+    },
+    "budget_sale": {
+     "gap": -25,
+     "budget": "₦1.3B",
+     "asking": "₦1.7B",
+     "within": 39
+    },
+    "enq_sale": 31,
+    "beds": {
+     "1": 7.2,
+     "2": 13.5,
+     "3": 2.4,
+     "4": -11.8,
+     "5": -11.4
+    },
+    "furnished": [
+     4.4,
+     19.2
+    ],
+    "serviced": [
+     2.9,
+     55.4
+    ]
+   },
+   "rent_mom": 0.8,
+   "sale_mom": 3.6
+  },
+  "ajah": {
+   "demand": {
+    "searches": 77021,
+    "spl": 6,
+    "spl_rent": {
+     "v": 16.1,
+     "searches": 61298,
+     "listings": 3807,
+     "index": 136
+    },
+    "nothing_rent": {
+     "pct": 11.6,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -32,
+     "budget": "₦2.7M",
+     "asking": "₦4M",
+     "within": 33
+    },
+    "enq_rent": 226,
+    "spl_sale": {
+     "v": 1.7,
+     "searches": 15723,
+     "listings": 9017,
+     "index": 61
+    },
+    "nothing_sale": {
+     "pct": 8.2,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_sale": {
+     "gap": -27,
+     "budget": "₦119.8M",
+     "asking": "₦165M",
+     "within": 27
+    },
+    "enq_sale": 29,
+    "beds": {
+     "1": 24.7,
+     "2": 19.3,
+     "3": -1.3,
+     "4": -25.9,
+     "5": -16.9
+    },
+    "furnished": [
+     1.4,
+     11.1
+    ],
+    "serviced": [
+     1.3,
+     26.2
+    ]
+   },
+   "rent_mom": 0.1,
+   "sale_mom": 0.1
+  },
+  "victoria-island": {
+   "demand": {
+    "searches": 21482,
+    "spl": 3.4,
+    "spl_rent": {
+     "v": 4.9,
+     "searches": 14502,
+     "listings": 2937,
+     "index": 42
+    },
+    "nothing_rent": {
+     "pct": 6.8,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -48,
+     "budget": "₦14.3M",
+     "asking": "₦27.5M",
+     "within": 17
+    },
+    "enq_rent": 78,
+    "spl_sale": {
+     "v": 2,
+     "searches": 6980,
+     "listings": 3467,
+     "index": 71
+    },
+    "nothing_sale": {
+     "pct": 5.3,
+     "mostly": "Mostly 3 bedroom · ₦200M to ₦300M"
+    },
+    "budget_sale": {
+     "gap": -43,
+     "budget": "₦408.6M",
+     "asking": "₦720M",
+     "within": 20
+    },
+    "enq_sale": 36,
+    "beds": {
+     "1": 12.6,
+     "2": 0.6,
+     "3": -4.1,
+     "4": -6,
+     "5": -3.1
+    },
+    "furnished": [
+     3.6,
+     23.1
+    ],
+    "serviced": [
+     2.7,
+     53.9
+    ]
+   },
+   "rent_mom": -0.9,
+   "sale_mom": 1
+  },
+  "ikeja": {
+   "demand": {
+    "searches": 38543,
+    "spl": 4.5,
+    "spl_rent": {
+     "v": 11.6,
+     "searches": 25288,
+     "listings": 2184,
+     "index": 98
+    },
+    "nothing_rent": {
+     "pct": 12.9,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -81,
+     "budget": "₦4.7M",
+     "asking": "₦25M",
+     "within": 11
+    },
+    "enq_rent": 124,
+    "spl_sale": {
+     "v": 2.1,
+     "searches": 13255,
+     "listings": 6464,
+     "index": 72
+    },
+    "nothing_sale": {
+     "pct": 7,
+     "mostly": "Mostly 2 bedroom · ₦2M to ₦3M"
+    },
+    "budget_sale": {
+     "gap": -50,
+     "budget": "₦238.7M",
+     "asking": "₦480M",
+     "within": 15
+    },
+    "enq_sale": 31,
+    "beds": {
+     "1": 20.8,
+     "2": 24.2,
+     "3": 3.4,
+     "4": -27.5,
+     "5": -21.1
+    },
+    "furnished": [
+     2,
+     16.9
+    ],
+    "serviced": [
+     1.1,
+     17.7
+    ]
+   },
+   "rent_mom": 4.8,
+   "sale_mom": 0.5
+  },
+  "lekki-ibeju": {
+   "demand": {
+    "searches": 19408,
+    "spl": 7.4,
+    "spl_rent": {
+     "v": 18.4,
+     "searches": 13154,
+     "listings": 714,
+     "index": 156
+    },
+    "nothing_rent": {
+     "pct": 11.2,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": 7,
+     "budget": "₦2.1M",
+     "asking": "₦2M",
+     "within": 53
+    },
+    "enq_rent": 291,
+    "spl_sale": {
+     "v": 3.3,
+     "searches": 6254,
+     "listings": 1917,
+     "index": 115
+    },
+    "nothing_sale": {
+     "pct": 7.7,
+     "mostly": "Mostly 2 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_sale": {
+     "gap": -23,
+     "budget": "₦65.1M",
+     "asking": "₦85M",
+     "within": 36
+    },
+    "enq_sale": 24,
+    "beds": {
+     "1": 14.3,
+     "2": 21.8,
+     "3": -13.6,
+     "4": -15.7,
+     "5": -6.9
+    },
+    "furnished": [
+     0.7,
+     13.7
+    ],
+    "serviced": [
+     0.8,
+     13.7
+    ]
+   },
+   "rent_mom": 2.6,
+   "sale_mom": 0.3
+  },
+  "magodo": {
+   "demand": {
+    "searches": 10947,
+    "spl": 5.2,
+    "spl_rent": {
+     "v": 16.9,
+     "searches": 7181,
+     "listings": 424,
+     "index": 143
+    },
+    "nothing_rent": {
+     "pct": 10.1,
+     "mostly": "Mostly 2 bedroom · ₦5M to ₦7M"
+    },
+    "budget_rent": {
+     "gap": -36,
+     "budget": "₦5.8M",
+     "asking": "₦9M",
+     "within": 21
+    },
+    "enq_rent": 135,
+    "spl_sale": {
+     "v": 2.3,
+     "searches": 3766,
+     "listings": 1670,
+     "index": 80
+    },
+    "nothing_sale": {
+     "pct": 6.3,
+     "mostly": "Mostly 3 bedroom · ₦100M to ₦150M"
+    },
+    "budget_sale": {
+     "gap": -53,
+     "budget": "₦212.4M",
+     "asking": "₦450M",
+     "within": 10
+    },
+    "enq_sale": 24,
+    "beds": {
+     "1": 18,
+     "2": 24.5,
+     "3": 12.7,
+     "4": -26.1,
+     "5": -29
+    },
+    "furnished": [
+     1.3,
+     5.4
+    ],
+    "serviced": [
+     0.5,
+     2.8
+    ]
+   },
+   "rent_mom": -3.3,
+   "sale_mom": 1.4
+  },
+  "gbagada": {
+   "demand": {
+    "searches": 11355,
+    "spl": 7.6,
+    "spl_rent": {
+     "v": 25,
+     "searches": 8799,
+     "listings": 352,
+     "index": 211
+    },
+    "nothing_rent": {
+     "pct": 13,
+     "mostly": "Mostly 2 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -24,
+     "budget": "₦4.9M",
+     "asking": "₦6.5M",
+     "within": 37
+    },
+    "enq_rent": 180,
+    "spl_sale": {
+     "v": 2.2,
+     "searches": 2556,
+     "listings": 1145,
+     "index": 79
+    },
+    "nothing_sale": {
+     "pct": 9.4,
+     "mostly": "Mostly 2 bedroom · ₦5M to ₦7M"
+    },
+    "budget_sale": {
+     "gap": -26,
+     "budget": "₦201.2M",
+     "asking": "₦270M",
+     "within": 35
+    },
+    "enq_sale": 25,
+    "beds": {
+     "1": 18.7,
+     "2": 28.7,
+     "3": -7.5,
+     "4": -32.9,
+     "5": -7
+    },
+    "furnished": [
+     1,
+     7.4
+    ],
+    "serviced": [
+     0.5,
+     6.8
+    ]
+   },
+   "rent_mom": 1.9,
+   "sale_mom": 1.1
+  },
+  "yaba": {
+   "demand": {
+    "searches": 15128,
+    "spl": 10.9,
+    "spl_rent": {
+     "v": 22.5,
+     "searches": 12304,
+     "listings": 547,
+     "index": 190
+    },
+    "nothing_rent": {
+     "pct": 12.2,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": -35,
+     "budget": "₦2.9M",
+     "asking": "₦4.5M",
+     "within": 28
+    },
+    "enq_rent": 220,
+    "spl_sale": {
+     "v": 3.4,
+     "searches": 2824,
+     "listings": 836,
+     "index": 119
+    },
+    "nothing_sale": {
+     "pct": 13.2,
+     "mostly": "Mostly 2 bedroom · ₦2M to ₦3M"
+    },
+    "budget_sale": {
+     "gap": -52,
+     "budget": "₦120.3M",
+     "asking": "₦250M",
+     "within": 18
+    },
+    "enq_sale": 41,
+    "beds": {
+     "1": 19,
+     "2": 8.2,
+     "3": -9.9,
+     "4": -11.6,
+     "5": -5.7
+    },
+    "furnished": [
+     2,
+     12.1
+    ],
+    "serviced": [
+     1.3,
+     13.3
+    ]
+   },
+   "rent_mom": -3.6,
+   "sale_mom": 1.3
+  },
+  "surulere": {
+   "demand": {
+    "searches": 15762,
+    "spl": 8.8,
+    "spl_rent": {
+     "v": 31.9,
+     "searches": 11626,
+     "listings": 364,
+     "index": 270
+    },
+    "nothing_rent": {
+     "pct": 18,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": -40,
+     "budget": "₦3.6M",
+     "asking": "₦6M",
+     "within": 32
+    },
+    "enq_rent": 240,
+    "spl_sale": {
+     "v": 2.9,
+     "searches": 4136,
+     "listings": 1436,
+     "index": 101
+    },
+    "nothing_sale": {
+     "pct": 12,
+     "mostly": "Mostly 3 bedroom · ₦2M to ₦3M"
+    },
+    "budget_sale": {
+     "gap": -43,
+     "budget": "₦172.2M",
+     "asking": "₦300M",
+     "within": 27
+    },
+    "enq_sale": 31,
+    "beds": {
+     "1": 21.3,
+     "2": 13.1,
+     "3": -2.8,
+     "4": -21.7,
+     "5": -9.9
+    },
+    "furnished": [
+     1.3,
+     8.2
+    ],
+    "serviced": [
+     0.7,
+     5.8
+    ]
+   },
+   "rent_mom": 7.6,
+   "sale_mom": 1.9
+  },
+  "maryland": {
+   "demand": {
+    "searches": 6812,
+    "spl": 5.5,
+    "spl_rent": {
+     "v": 15.5,
+     "searches": 4463,
+     "listings": 288,
+     "index": 131
+    },
+    "nothing_rent": {
+     "pct": 13,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -69,
+     "budget": "₦5.3M",
+     "asking": "₦17M",
+     "within": 14
+    },
+    "enq_rent": 115,
+    "spl_sale": {
+     "v": 2.5,
+     "searches": 2349,
+     "listings": 949,
+     "index": 87
+    },
+    "nothing_sale": {
+     "pct": 8.3,
+     "mostly": "Mostly 3 bedroom · ₦100M to ₦150M"
+    },
+    "budget_sale": {
+     "gap": -27,
+     "budget": "₦255.9M",
+     "asking": "₦350M",
+     "within": 22
+    },
+    "enq_sale": 22,
+    "beds": {
+     "1": 19.7,
+     "2": 23.8,
+     "3": 1.6,
+     "4": -39.1,
+     "5": -6.1
+    },
+    "furnished": [
+     1.2,
+     13.9
+    ],
+    "serviced": [
+     0.6,
+     10.8
+    ]
+   },
+   "rent_mom": 9.9,
+   "sale_mom": 0.5
+  },
+  "ogudu": {
+   "demand": {
+    "searches": 5884,
+    "spl": 6.7,
+    "spl_rent": {
+     "v": 28.9,
+     "searches": 4304,
+     "listings": 149,
+     "index": 244
+    },
+    "nothing_rent": {
+     "pct": 8.9,
+     "mostly": "Mostly 2 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -70,
+     "budget": "₦5.1M",
+     "asking": "₦17M",
+     "within": 19
+    },
+    "enq_rent": 207,
+    "spl_sale": {
+     "v": 2.2,
+     "searches": 1580,
+     "listings": 736,
+     "index": 76
+    },
+    "nothing_sale": {
+     "pct": 6.9,
+     "mostly": "Mostly 3 bedroom · ₦500K to ₦700K"
+    },
+    "budget_sale": {
+     "gap": -45,
+     "budget": "₦233.1M",
+     "asking": "₦420M",
+     "within": 11
+    },
+    "enq_sale": 24,
+    "beds": {
+     "1": 18.2,
+     "2": 35,
+     "3": 19.2,
+     "4": -58.7,
+     "5": -13.7
+    },
+    "furnished": [
+     1.2,
+     6
+    ],
+    "serviced": [
+     0.5,
+     3.4
+    ]
+   },
+   "rent_mom": -2.1,
+   "sale_mom": 1
+  },
+  "ketu": {
+   "demand": {
+    "searches": 5255,
+    "spl": 12.7,
+    "spl_rent": {
+     "v": 40,
+     "searches": 4003,
+     "listings": 100,
+     "index": 338
+    },
+    "nothing_rent": {
+     "pct": 11.1,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": -10,
+     "budget": "₦2.7M",
+     "asking": "₦3M",
+     "within": 37
+    },
+    "enq_rent": 257,
+    "spl_sale": {
+     "v": 4,
+     "searches": 1252,
+     "listings": 314,
+     "index": 140
+    },
+    "nothing_sale": {
+     "pct": 12.2,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_sale": {
+     "gap": -16,
+     "budget": "₦118M",
+     "asking": "₦140M",
+     "within": 40
+    },
+    "enq_sale": 49,
+    "beds": {
+     "1": 9.7,
+     "2": 28.9,
+     "3": -13.4,
+     "4": -8.1,
+     "5": -17.1
+    },
+    "furnished": [
+     1.2,
+     12
+    ],
+    "serviced": [
+     0.3,
+     6
+    ]
+   },
+   "rent_mom": -0.6,
+   "sale_mom": 0.2
+  },
+  "shomolu": {
+   "demand": {
+    "searches": 4450,
+    "spl": 11.5,
+    "spl_rent": {
+     "v": 21.5,
+     "searches": 3676,
+     "listings": 171,
+     "index": 182
+    },
+    "nothing_rent": {
+     "pct": 14.6,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": 34,
+     "budget": "₦2.4M",
+     "asking": "₦1.8M",
+     "within": 60
+    },
+    "enq_rent": 163,
+    "spl_sale": {
+     "v": 3.6,
+     "searches": 774,
+     "listings": 215,
+     "index": 127
+    },
+    "nothing_sale": {
+     "pct": 11.4,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_sale": {
+     "gap": -43,
+     "budget": "₦136.3M",
+     "asking": "₦240M",
+     "within": 27
+    },
+    "enq_sale": 44,
+    "beds": {
+     "1": 3.4,
+     "2": 14,
+     "3": 3.3,
+     "4": -13.2,
+     "5": -7.5
+    },
+    "furnished": [
+     0.7,
+     3.5
+    ],
+    "serviced": [
+     0.9,
+     4.7
+    ]
+   },
+   "rent_mom": 1,
+   "sale_mom": -1.6
+  },
+  "ojodu": {
+   "demand": {
+    "searches": 4786,
+    "spl": 6.8,
+    "spl_rent": {
+     "v": 27,
+     "searches": 3828,
+     "listings": 142,
+     "index": 228
+    },
+    "nothing_rent": {
+     "pct": 17.7,
+     "mostly": "Mostly 2 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": -29,
+     "budget": "₦2.5M",
+     "asking": "₦3.5M",
+     "within": 27
+    },
+    "enq_rent": 216,
+    "spl_sale": {
+     "v": 1.7,
+     "searches": 958,
+     "listings": 567,
+     "index": 60
+    },
+    "nothing_sale": {
+     "pct": 12,
+     "mostly": "Mostly 3 bedroom · ₦70M to ₦100M"
+    },
+    "budget_sale": {
+     "gap": -44,
+     "budget": "₦139.1M",
+     "asking": "₦250M",
+     "within": 16
+    },
+    "enq_sale": 16,
+    "beds": {
+     "1": 20.7,
+     "2": 31.7,
+     "3": 3.2,
+     "4": -41,
+     "5": -14.5
+    },
+    "furnished": [
+     1.4,
+     19
+    ],
+    "serviced": [
+     0.8,
+     3.5
+    ]
+   },
+   "rent_mom": -4.6,
+   "sale_mom": 2.1
+  },
+  "ikorodu": {
+   "demand": {
+    "searches": 12922,
+    "spl": 19,
+    "spl_rent": {
+     "v": 44.7,
+     "searches": 9332,
+     "listings": 209,
+     "index": 377
+    },
+    "nothing_rent": {
+     "pct": 16.4,
+     "mostly": "Mostly 2 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": 72,
+     "budget": "₦1.4M",
+     "asking": "₦800K",
+     "within": 71
+    },
+    "enq_rent": 536,
+    "spl_sale": {
+     "v": 7.6,
+     "searches": 3590,
+     "listings": 473,
+     "index": 267
+    },
+    "nothing_sale": {
+     "pct": 10.9,
+     "mostly": "Mostly 2 bedroom · ₦700K to ₦1M"
+    },
+    "budget_sale": {
+     "gap": -11,
+     "budget": "₦40M",
+     "asking": "₦45M",
+     "within": 48
+    },
+    "enq_sale": 50,
+    "beds": {
+     "1": 12.6,
+     "2": 19.6,
+     "3": -9.7,
+     "4": -9.6,
+     "5": -13
+    },
+    "furnished": [
+     2.5,
+     39.2
+    ],
+    "serviced": [
+     0.8,
+     9.6
+    ]
+   },
+   "rent_mom": 6.4,
+   "sale_mom": -4.4
+  },
+  "isolo": {
+   "demand": {
+    "searches": 6732,
+    "spl": 7.4,
+    "spl_rent": {
+     "v": 22.7,
+     "searches": 4962,
+     "listings": 219,
+     "index": 192
+    },
+    "nothing_rent": {
+     "pct": 18.1,
+     "mostly": "Mostly 2 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": -19,
+     "budget": "₦2.8M",
+     "asking": "₦3.5M",
+     "within": 35
+    },
+    "enq_rent": 223,
+    "spl_sale": {
+     "v": 2.5,
+     "searches": 1770,
+     "listings": 696,
+     "index": 89
+    },
+    "nothing_sale": {
+     "pct": 11.1,
+     "mostly": "Mostly 2 bedroom · ₦20M to ₦30M"
+    },
+    "budget_sale": {
+     "gap": -53,
+     "budget": "₦121.4M",
+     "asking": "₦260M",
+     "within": 14
+    },
+    "enq_sale": 30,
+    "beds": {
+     "1": 21.9,
+     "2": 16.4,
+     "3": -3.3,
+     "4": -10,
+     "5": -25.1
+    },
+    "furnished": [
+     1.1,
+     18.7
+    ],
+    "serviced": [
+     0.8,
+     5.9
+    ]
+   },
+   "rent_mom": 4.1,
+   "sale_mom": -4.4
+  },
+  "isheri-north": {
+   "demand": {
+    "searches": 2286,
+    "spl": 4.4,
+    "spl_rent": {
+     "v": 14.3,
+     "searches": 1357,
+     "listings": 95,
+     "index": 121
+    },
+    "nothing_rent": {
+     "pct": 12.6,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -40,
+     "budget": "₦4.2M",
+     "asking": "₦7M",
+     "within": 31
+    },
+    "enq_rent": 111,
+    "spl_sale": {
+     "v": 2.2,
+     "searches": 929,
+     "listings": 431,
+     "index": 76
+    },
+    "nothing_sale": {
+     "pct": 2.9,
+     "mostly": "Mostly 2 bedroom · ₦100M to ₦150M"
+    },
+    "budget_sale": {
+     "gap": -5,
+     "budget": "₦200M",
+     "asking": "₦210M",
+     "within": 50
+    },
+    "enq_sale": 46,
+    "beds": {
+     "1": 14.6,
+     "2": 21.3,
+     "3": 15.2,
+     "4": -39.5,
+     "5": -11.6
+    },
+    "furnished": [
+     0.7,
+     11.6
+    ],
+    "serviced": [
+     0.4,
+     5.3
+    ]
+   },
+   "rent_mom": 22.6,
+   "sale_mom": 1.3
+  },
+  "eko-atlantic-city": {
+   "demand": {
+    "searches": 1813,
+    "spl": 11.4,
+    "spl_rent": {
+     "v": 10.8,
+     "searches": 553,
+     "listings": 51,
+     "index": 92
+    },
+    "nothing_rent": {
+     "pct": 18.3,
+     "mostly": "Mostly 1 bedroom · ₦30M to ₦50M"
+    },
+    "budget_rent": null,
+    "enq_rent": 22,
+    "spl_sale": {
+     "v": 11.7,
+     "searches": 1260,
+     "listings": 108,
+     "index": 411
+    },
+    "nothing_sale": {
+     "pct": 4.5,
+     "mostly": "Mostly 2 bedroom · ₦2B to ₦3B"
+    },
+    "budget_sale": {
+     "gap": -36,
+     "budget": "₦580M",
+     "asking": "₦900M",
+     "within": 8
+    },
+    "enq_sale": 12,
+    "beds": {
+     "1": 9.3,
+     "2": -15.4,
+     "3": -13.3,
+     "4": 11,
+     "5": 8.5
+    },
+    "furnished": [
+     5.4,
+     47.1
+    ],
+    "serviced": [
+     2.4,
+     43.1
+    ]
+   },
+   "rent_mom": 3.2,
+   "sale_mom": 1.7
+  },
+  "agege": {
+   "demand": {
+    "searches": 7721,
+    "spl": 10.7,
+    "spl_rent": {
+     "v": 62.5,
+     "searches": 5249,
+     "listings": 84,
+     "index": 528
+    },
+    "nothing_rent": {
+     "pct": 24.2,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -23,
+     "budget": "₦2.3M",
+     "asking": "₦3M",
+     "within": 39
+    },
+    "enq_rent": 375,
+    "spl_sale": {
+     "v": 3.9,
+     "searches": 2472,
+     "listings": 639,
+     "index": 136
+    },
+    "nothing_sale": {
+     "pct": 13.1,
+     "mostly": "Mostly 3 bedroom · ₦2M to ₦3M"
+    },
+    "budget_sale": {
+     "gap": -50,
+     "budget": "₦115.2M",
+     "asking": "₦230M",
+     "within": 18
+    },
+    "enq_sale": 34,
+    "beds": {
+     "1": 28.7,
+     "2": 24.7,
+     "3": -1.3,
+     "4": -39.2,
+     "5": -13.1
+    },
+    "furnished": [
+     1.5,
+     13.1
+    ],
+    "serviced": [
+     1,
+     7.1
+    ]
+   },
+   "rent_mom": 10.4,
+   "sale_mom": 10.5
+  },
+  "ilupeju": {
+   "demand": {
+    "searches": 2772,
+    "spl": 8.6,
+    "spl_rent": {
+     "v": 30.1,
+     "searches": 2015,
+     "listings": 67,
+     "index": 254
+    },
+    "nothing_rent": {
+     "pct": 13.1,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": -57,
+     "budget": "₦4.3M",
+     "asking": "₦10M",
+     "within": 36
+    },
+    "enq_rent": 239,
+    "spl_sale": {
+     "v": 3,
+     "searches": 757,
+     "listings": 256,
+     "index": 104
+    },
+    "nothing_sale": {
+     "pct": 8.6,
+     "mostly": "Mostly 3 bedroom · ₦100M to ₦150M"
+    },
+    "budget_sale": {
+     "gap": -67,
+     "budget": "₦233.9M",
+     "asking": "₦700M",
+     "within": 17
+    },
+    "enq_sale": 27,
+    "beds": {
+     "1": 21,
+     "2": 26.5,
+     "3": -12.2,
+     "4": -12.9,
+     "5": -22.5
+    },
+    "furnished": [
+     1.6,
+     11.9
+    ],
+    "serviced": [
+     1,
+     11.9
+    ]
+   },
+   "rent_mom": -53.8,
+   "sale_mom": -6.9
+  },
+  "ipaja": {
+   "demand": {
+    "searches": 3819,
+    "spl": 9.2,
+    "spl_rent": {
+     "v": 56.6,
+     "searches": 2548,
+     "listings": 45,
+     "index": 479
+    },
+    "nothing_rent": {
+     "pct": 27.2,
+     "mostly": "Mostly 2 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": 48,
+     "budget": "₦1.5M",
+     "asking": "₦1M",
+     "within": 67
+    },
+    "enq_rent": 429,
+    "spl_sale": {
+     "v": 3.4,
+     "searches": 1271,
+     "listings": 371,
+     "index": 121
+    },
+    "nothing_sale": {
+     "pct": 16.1,
+     "mostly": "Mostly 3 bedroom · ₦700K to ₦1M"
+    },
+    "budget_sale": {
+     "gap": -44,
+     "budget": "₦55.8M",
+     "asking": "₦100M",
+     "within": 21
+    },
+    "enq_sale": 25,
+    "beds": {
+     "1": 18.8,
+     "2": 18.9,
+     "3": -8.5,
+     "4": -10.3,
+     "5": -18.9
+    },
+    "furnished": [
+     1.1,
+     8.9
+    ],
+    "serviced": [
+     1.1,
+     4.4
+    ]
+   },
+   "rent_mom": 7.4,
+   "sale_mom": -5
+  },
+  "alimosho": {
+   "demand": {
+    "searches": 5997,
+    "spl": 12.8,
+    "spl_rent": {
+     "v": 78.8,
+     "searches": 3781,
+     "listings": 48,
+     "index": 666
+    },
+    "nothing_rent": {
+     "pct": 25,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": -10,
+     "budget": "₦2.5M",
+     "asking": "₦2.8M",
+     "within": 46
+    },
+    "enq_rent": 285,
+    "spl_sale": {
+     "v": 5.3,
+     "searches": 2216,
+     "listings": 419,
+     "index": 186
+    },
+    "nothing_sale": {
+     "pct": 10.6,
+     "mostly": "Mostly 3 bedroom · ₦50M to ₦70M"
+    },
+    "budget_sale": {
+     "gap": -67,
+     "budget": "₦66.1M",
+     "asking": "₦200M",
+     "within": 12
+    },
+    "enq_sale": 67,
+    "beds": {
+     "1": 23.6,
+     "2": 18.6,
+     "3": -1.2,
+     "4": -8.2,
+     "5": -32.9
+    },
+    "furnished": [
+     1.3,
+     12.5
+    ],
+    "serviced": [
+     0.6,
+     2.1
+    ]
+   },
+   "rent_mom": -2.7,
+   "sale_mom": -0.1
+  },
+  "kosofe": {
+   "demand": {
+    "searches": 1582,
+    "spl": 15.4,
+    "spl_rent": {
+     "v": 52.6,
+     "searches": 1210,
+     "listings": 23,
+     "index": 445
+    },
+    "nothing_rent": {
+     "pct": 28.1,
+     "mostly": "Mostly 2 bedroom · ₦700K to ₦1M"
+    },
+    "budget_rent": {
+     "gap": -28,
+     "budget": "₦2.7M",
+     "asking": "₦3.8M",
+     "within": 35
+    },
+    "enq_rent": 200,
+    "spl_sale": {
+     "v": 4.7,
+     "searches": 372,
+     "listings": 80,
+     "index": 164
+    },
+    "nothing_sale": {
+     "pct": 12.4,
+     "mostly": "Mostly 3 bedroom · ₦100M to ₦150M"
+    },
+    "budget_sale": null,
+    "enq_sale": 31,
+    "beds": {
+     "1": 24.6,
+     "2": 26.8,
+     "3": -11.3,
+     "4": -24.7,
+     "5": -15.4
+    },
+    "furnished": [
+     0.7,
+     4.3
+    ],
+    "serviced": [
+     0.7,
+     0
+    ]
+   },
+   "rent_mom": -0.2,
+   "sale_mom": null
+  },
+  "amuwo-odofin": {
+   "demand": {
+    "searches": 3694,
+    "spl": 9.4,
+    "spl_rent": {
+     "v": 36.2,
+     "searches": 2206,
+     "listings": 61,
+     "index": 306
+    },
+    "nothing_rent": {
+     "pct": 32,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -73,
+     "budget": "₦2.7M",
+     "asking": "₦10M",
+     "within": 12
+    },
+    "enq_rent": 172,
+    "spl_sale": {
+     "v": 4.5,
+     "searches": 1488,
+     "listings": 333,
+     "index": 157
+    },
+    "nothing_sale": {
+     "pct": 14.4,
+     "mostly": "Mostly 3 bedroom · ₦50M to ₦70M"
+    },
+    "budget_sale": {
+     "gap": -64,
+     "budget": "₦146M",
+     "asking": "₦400M",
+     "within": 12
+    },
+    "enq_sale": 47,
+    "beds": {
+     "1": 23.6,
+     "2": 14.8,
+     "3": 13.5,
+     "4": -20.8,
+     "5": -31.1
+    },
+    "furnished": [
+     1.1,
+     19.7
+    ],
+    "serviced": [
+     1.2,
+     13.1
+    ]
+   },
+   "rent_mom": -0.4,
+   "sale_mom": 1.5
+  },
+  "mushin": {
+   "demand": {
+    "searches": 1168,
+    "spl": 4.3,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 4.3,
+     "searches": 442,
+     "listings": 102,
+     "index": 152
+    },
+    "nothing_sale": {
+     "pct": 15.2,
+     "mostly": "Mostly 3 bedroom · ₦50M to ₦70M"
+    },
+    "budget_sale": null,
+    "enq_sale": 58,
+    "beds": {
+     "1": 14.9,
+     "2": -20.5,
+     "3": 20,
+     "4": 11.9,
+     "5": -26.5
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": null
+  },
+  "ikotun": {
+   "demand": {
+    "searches": 2668,
+    "spl": 3.5,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 3.5,
+     "searches": 1036,
+     "listings": 299,
+     "index": 122
+    },
+    "nothing_sale": {
+     "pct": 6.6,
+     "mostly": "Mostly 2 bedroom · ₦20M to ₦30M"
+    },
+    "budget_sale": {
+     "gap": -42,
+     "budget": "₦70M",
+     "asking": "₦120M",
+     "within": 19
+    },
+    "enq_sale": 39,
+    "beds": {
+     "1": 7.2,
+     "2": 6.3,
+     "3": 14.1,
+     "4": -5.3,
+     "5": -22.4
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": -1.1
+  },
+  "ifako-ijaiye": {
+   "demand": {
+    "searches": 1237,
+    "spl": 3.2,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 3.2,
+     "searches": 536,
+     "listings": 166,
+     "index": 114
+    },
+    "nothing_sale": {
+     "pct": 11.4,
+     "mostly": "Mostly 3 bedroom · ₦50M to ₦70M"
+    },
+    "budget_sale": {
+     "gap": -50,
+     "budget": "₦65.7M",
+     "asking": "₦130M",
+     "within": 25
+    },
+    "enq_sale": 18,
+    "beds": {
+     "1": 6.8,
+     "2": 6.3,
+     "3": 23,
+     "4": -15.4,
+     "5": -20.8
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": -1.6
+  },
+  "isheri": {
+   "demand": {
+    "searches": 391,
+    "spl": 3.2,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 3.2,
+     "searches": 143,
+     "listings": 45,
+     "index": 112
+    },
+    "nothing_sale": {
+     "pct": 16.1,
+     "mostly": "Mostly 3 bedroom · ₦50M to ₦70M"
+    },
+    "budget_sale": null,
+    "enq_sale": 9,
+    "beds": {
+     "1": 4.3,
+     "2": 10.7,
+     "3": 3.5,
+     "4": -23.7,
+     "5": 5
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": 6.3
+  },
+  "epe": {
+   "demand": {
+    "searches": 1648,
+    "spl": 5.8,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 5.8,
+     "searches": 915,
+     "listings": 157,
+     "index": 205
+    },
+    "nothing_sale": {
+     "pct": 9.7,
+     "mostly": "Mostly 4 bedroom · ₦700K to ₦1M"
+    },
+    "budget_sale": {
+     "gap": 69,
+     "budget": "₦27.1M",
+     "asking": "₦16M",
+     "within": 64
+    },
+    "enq_sale": 29,
+    "beds": {
+     "1": 4.7,
+     "2": -0.6,
+     "3": -16.9,
+     "4": 19.1,
+     "5": -6.4
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": 3.4
+  },
+  "ayobo": {
+   "demand": {
+    "searches": 891,
+    "spl": 3.5,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 3.5,
+     "searches": 292,
+     "listings": 84,
+     "index": 123
+    },
+    "nothing_sale": {
+     "pct": 11,
+     "mostly": "Mostly 2 bedroom · ₦500K to ₦700K"
+    },
+    "budget_sale": null,
+    "enq_sale": 23,
+    "beds": {
+     "1": 9.8,
+     "2": 2.5,
+     "3": 4.9,
+     "4": -9.8,
+     "5": -7.5
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": -1.1
+  },
+  "ejigbo": {
+   "demand": {
+    "searches": 460,
+    "spl": 5.9,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 5.9,
+     "searches": 225,
+     "listings": 38,
+     "index": 208
+    },
+    "nothing_sale": {
+     "pct": 20,
+     "mostly": "Mostly 3 bedroom · ₦20M to ₦30M"
+    },
+    "budget_sale": null,
+    "enq_sale": 74,
+    "beds": {
+     "1": 9.4,
+     "2": 18.8,
+     "3": -0.4,
+     "4": -5.1,
+     "5": -22.7
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": null
+  },
+  "ibeju": {
+   "demand": {
+    "searches": 415,
+    "spl": 5.1,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 5.1,
+     "searches": 149,
+     "listings": 29,
+     "index": 181
+    },
+    "nothing_sale": {
+     "pct": 21.5,
+     "mostly": "Mostly 2 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_sale": null,
+    "enq_sale": 14,
+    "beds": {
+     "1": 5.6,
+     "2": 42.3,
+     "3": -21.2,
+     "4": -35.7,
+     "5": 9
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": null
+  },
+  "lagos-island": {
+   "demand": {
+    "searches": 2643,
+    "spl": 21.1,
+    "spl_rent": {
+     "v": 83.1,
+     "searches": 1828,
+     "listings": 22,
+     "index": 702
+    },
+    "nothing_rent": {
+     "pct": 42.5,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -74,
+     "budget": "₦3.7M",
+     "asking": "₦14M",
+     "within": 14
+    },
+    "enq_rent": 96,
+    "spl_sale": {
+     "v": 7.9,
+     "searches": 815,
+     "listings": 103,
+     "index": 279
+    },
+    "nothing_sale": {
+     "pct": 20.2,
+     "mostly": "Mostly 2 bedroom · ₦20M to ₦30M"
+    },
+    "budget_sale": {
+     "gap": -95,
+     "budget": "₦137.5M",
+     "asking": "₦2.5B",
+     "within": 2
+    },
+    "enq_sale": 64,
+    "beds": {
+     "1": 29.5,
+     "2": 14,
+     "3": -9.9,
+     "4": -9,
+     "5": -24.6
+    },
+    "furnished": [
+     2,
+     4.5
+    ],
+    "serviced": [
+     1.1,
+     36.4
+    ]
+   },
+   "rent_mom": null,
+   "sale_mom": null
+  },
+  "ojo": {
+   "demand": {
+    "searches": 2075,
+    "spl": 5.4,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 5.4,
+     "searches": 684,
+     "listings": 127,
+     "index": 190
+    },
+    "nothing_sale": {
+     "pct": 15.6,
+     "mostly": "Mostly 1 bedroom · ₦500K to ₦700K"
+    },
+    "budget_sale": {
+     "gap": -72,
+     "budget": "₦52.5M",
+     "asking": "₦185M",
+     "within": 21
+    },
+    "enq_sale": 50,
+    "beds": {
+     "1": 10.9,
+     "2": 5.4,
+     "3": 12.3,
+     "4": 8.3,
+     "5": -36.8
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": null
+  },
+  "apapa": {
+   "demand": {
+    "searches": 2162,
+    "spl": 8.8,
+    "spl_rent": {
+     "v": 58.9,
+     "searches": 1414,
+     "listings": 24,
+     "index": 498
+    },
+    "nothing_rent": {
+     "pct": 36.5,
+     "mostly": "Mostly 1 bedroom · ₦2M to ₦3M"
+    },
+    "budget_rent": {
+     "gap": -96,
+     "budget": "₦2.6M",
+     "asking": "₦70M",
+     "within": 4
+    },
+    "enq_rent": 196,
+    "spl_sale": {
+     "v": 3.4,
+     "searches": 748,
+     "listings": 221,
+     "index": 119
+    },
+    "nothing_sale": {
+     "pct": 16.2,
+     "mostly": "Mostly 1 bedroom · ₦300M to ₦500M"
+    },
+    "budget_sale": null,
+    "enq_sale": 62,
+    "beds": {
+     "1": 32.9,
+     "2": 10.2,
+     "3": -9.8,
+     "4": -1.1,
+     "5": -32.2
+    },
+    "furnished": [
+     2.3,
+     0
+    ],
+    "serviced": [
+     2.8,
+     12.5
+    ]
+   },
+   "rent_mom": null,
+   "sale_mom": 27.3
+  },
+  "agbara-igbesa": {
+   "demand": {
+    "searches": 1029,
+    "spl": 4.5,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 4.5,
+     "searches": 316,
+     "listings": 71,
+     "index": 157
+    },
+    "nothing_sale": {
+     "pct": 18.7,
+     "mostly": "Mostly 3 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_sale": null,
+    "enq_sale": 23,
+    "beds": {
+     "1": 2.4,
+     "2": 15.1,
+     "3": 27.8,
+     "4": -20.3,
+     "5": -24.8
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": 7.8
+  },
+  "oshodi": {
+   "demand": {
+    "searches": 1533,
+    "spl": 15.3,
+    "spl_rent": {
+     "v": 45.1,
+     "searches": 1127,
+     "listings": 25,
+     "index": 381
+    },
+    "nothing_rent": {
+     "pct": 35.1,
+     "mostly": "Mostly 1 bedroom · ₦1M to ₦1.5M"
+    },
+    "budget_rent": {
+     "gap": -91,
+     "budget": "₦2.1M",
+     "asking": "₦22M",
+     "within": 12
+    },
+    "enq_rent": 120,
+    "spl_sale": {
+     "v": 5.4,
+     "searches": 406,
+     "listings": 75,
+     "index": 190
+    },
+    "nothing_sale": {
+     "pct": 13.8,
+     "mostly": "Mostly 1 bedroom · ₦100M to ₦150M"
+    },
+    "budget_sale": null,
+    "enq_sale": 71,
+    "beds": {
+     "1": 40.7,
+     "2": 18.4,
+     "3": -4.6,
+     "4": -4.7,
+     "5": -49.8
+    },
+    "furnished": [
+     1.6,
+     16
+    ],
+    "serviced": [
+     1.2,
+     4
+    ]
+   },
+   "rent_mom": null,
+   "sale_mom": null
+  },
+  "idimu": {
+   "demand": {
+    "searches": 356,
+    "spl": 4.4,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 4.4,
+     "searches": 159,
+     "listings": 36,
+     "index": 156
+    },
+    "nothing_sale": {
+     "pct": 15.7,
+     "mostly": "Mostly 4 bedroom · ₦50M to ₦70M"
+    },
+    "budget_sale": null,
+    "enq_sale": 42,
+    "beds": {
+     "1": 3.1,
+     "2": -5.1,
+     "3": 9.3,
+     "4": 21,
+     "5": -28.2
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": null
+  },
+  "ojota": {
+   "demand": {
+    "searches": 892,
+    "spl": 2.2,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 2.2,
+     "searches": 172,
+     "listings": 79,
+     "index": 77
+    },
+    "nothing_sale": {
+     "pct": 14.5,
+     "mostly": "Mostly 3 bedroom · ₦2M to ₦3M"
+    },
+    "budget_sale": null,
+    "enq_sale": 3,
+    "beds": {
+     "1": 3.7,
+     "2": 7.3,
+     "3": 7.3,
+     "4": 3.7,
+     "5": -21.9
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": null
+  },
+  "badagry": {
+   "demand": {
+    "searches": 809,
+    "spl": 10.1,
+    "spl_rent": null,
+    "nothing_rent": null,
+    "budget_rent": null,
+    "enq_rent": null,
+    "spl_sale": {
+     "v": 10.1,
+     "searches": 567,
+     "listings": 56,
+     "index": 357
+    },
+    "nothing_sale": {
+     "pct": 18.2,
+     "mostly": "Mostly 4 bedroom · ₦150M to ₦200M"
+    },
+    "budget_sale": null,
+    "enq_sale": 20,
+    "beds": {
+     "1": 1.4,
+     "2": -6.3,
+     "3": 5.9,
+     "4": 0.9,
+     "5": -1.9
+    },
+    "furnished": null,
+    "serviced": null
+   },
+   "rent_mom": null,
+   "sale_mom": -8.8
+  }
+ },
+ "diaspora": {
+  "lekki": 6.1,
+  "ajah": 5.1,
+  "ikoyi": 8.2,
+  "ikeja": 6.3,
+  "victoria-island": 5.5,
+  "lekki-ibeju": 6.2,
+  "magodo": 9.5,
+  "surulere": 5.9,
+  "ikorodu": 10.4,
+  "yaba": 4.6,
+  "gbagada": 4.8,
+  "maryland": 6.0,
+  "isolo": 6.6,
+  "agege": 7.8,
+  "isheri-north": 12.6,
+  "shomolu": 7.8,
+  "ogudu": 6.3,
+  "ketu": 5.9,
+  "ipaja": 12.3,
+  "ikotun": 17.4,
+  "ojodu": 6.1,
+  "alimosho": 7.8
+ },
+ "afford": [
+  [
+   "Lagos",
+   "Flat",
+   1,
+   3.7,
+   2.6,
+   -29,
+   1,
+   -73
+  ],
+  [
+   "Lekki",
+   "Flat",
+   1,
+   4.8,
+   4.1,
+   -15,
+   2,
+   -58
+  ],
+  [
+   "Ajah",
+   "Flat",
+   1,
+   2,
+   2.4,
+   19,
+   1,
+   -50
+  ],
+  [
+   "Surulere",
+   "Flat",
+   1,
+   2.5,
+   2.5,
+   -1,
+   1.4,
+   -47
+  ],
+  [
+   "Lagos",
+   "Flat",
+   2,
+   9.4,
+   5.2,
+   -44,
+   2,
+   -79
+  ],
+  [
+   "Lekki",
+   "Flat",
+   2,
+   11,
+   6.7,
+   -39,
+   3.8,
+   -66
+  ],
+  [
+   "Ajah",
+   "Flat",
+   2,
+   3.5,
+   3.1,
+   -9,
+   2,
+   -42
+  ],
+  [
+   "Surulere",
+   "Flat",
+   2,
+   5,
+   4,
+   -21,
+   2.5,
+   -50
+  ],
+  [
+   "Lagos",
+   "Flat",
+   3,
+   18,
+   6.7,
+   -63,
+   3,
+   -83
+  ],
+  [
+   "Ajah",
+   "Flat",
+   3,
+   4.8,
+   4.1,
+   -16,
+   3,
+   -38
+  ],
+  [
+   "Lekki",
+   "Flat",
+   3,
+   14.1,
+   12.6,
+   -11,
+   null,
+   null
+  ],
+  [
+   "Lagos",
+   "Flat",
+   4,
+   49.5,
+   14.9,
+   -70,
+   null,
+   null
+  ],
+  [
+   "Lagos",
+   "House",
+   2,
+   7.8,
+   6.7,
+   -15,
+   2,
+   -74
+  ],
+  [
+   "Lekki",
+   "House",
+   2,
+   10.8,
+   10.8,
+   0,
+   null,
+   null
+  ],
+  [
+   "Ajah",
+   "House",
+   2,
+   5.7,
+   4.3,
+   -25,
+   null,
+   null
+  ],
+  [
+   "Lagos",
+   "House",
+   3,
+   10.3,
+   11.6,
+   12,
+   3,
+   -71
+  ],
+  [
+   "Lekki",
+   "House",
+   3,
+   11,
+   12.9,
+   17,
+   null,
+   null
+  ],
+  [
+   "Ajah",
+   "House",
+   3,
+   6.7,
+   6.3,
+   -5,
+   null,
+   null
+  ],
+  [
+   "Lekki",
+   "House",
+   4,
+   14,
+   22.6,
+   61,
+   null,
+   null
+  ]
+ ]
+}

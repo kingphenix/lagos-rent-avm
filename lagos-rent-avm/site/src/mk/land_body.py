@@ -1,0 +1,7 @@
+rep('<input id="adj" type="number" min="-60" max="300" step="5" value="0" inputmode="numeric"></div>',
+    '<input id="adj" type="number" min="-60" max="300" step="5" value="0" inputmode="numeric"><span class="small adjnote" id="adjNote"></span></div>')
+rep('<button aria-pressed="false" data-o="yield"><i></i>Yield</button>','<button aria-pressed="false" data-o="yield"><i></i>Yield</button><button aria-pressed="false" data-o="land"><i></i>Land</button>')
+rep('<h1>All 48 Lagos areas</h1><p>Median yearly rent, sale price and gross yield for each area NPC tracks.','<h1>All 48 Lagos areas</h1><p>Median yearly rent, sale price, land price per square metre and gross yield for each area NPC tracks.')
+rep('    <p class="note">Places within an area (for example Banana Island in Ikoyi)','    <p class="note"><b>Land prices.</b> Figures marked “published” come from the named 2026 surveys (Lagos Realty; Nigeria Housing Market). NPC publishes no land index, so every other area is <i>estimated</i> from its NPC median house price, using the relationship between house prices and land prices in the published areas. Estimates can be off by half either way, so treat them as a guide.</p>\n    <p class="note">Places within an area (for example Banana Island in Ikoyi)')
+
+rep('<a class="mark" href="#value"><i></i>Lagos Rent AVM</a>','<a class="mark" href="#value" aria-label="Lagos Rent AVM"><i></i>Lagos Rent <b>AVM</b></a>')

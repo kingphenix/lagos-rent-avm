@@ -1,0 +1,177 @@
+{
+  "n_listings": 19988,
+  "folds": 5,
+  "overall": {
+    "Area index (desk)": {
+      "MAE_NGN": 4519091.215129077,
+      "MedAE_NGN": 2440000.0,
+      "MAPE_pct": 24.452387489607254,
+      "MdAPE_pct": 19.158897100694062,
+      "R2_log": 0.8914096259339517,
+      "R2": 0.836551414851658,
+      "within_10pct": 27.951771062637583,
+      "within_20pct": 51.82609565739443
+    },
+    "Comparables": {
+      "MAE_NGN": 3979301.3926538937,
+      "MedAE_NGN": 2090000.0,
+      "MAPE_pct": 21.929293184111042,
+      "MdAPE_pct": 16.81668930891202,
+      "R2_log": 0.9120790922847615,
+      "R2": 0.8679195501780552,
+      "within_10pct": 30.93356013608165,
+      "within_20pct": 57.619571743045825
+    },
+    "Hedonic": {
+      "MAE_NGN": 3660986.213757827,
+      "MedAE_NGN": 2097461.1132460944,
+      "MAPE_pct": 20.716282499060473,
+      "MdAPE_pct": 16.66254920842462,
+      "R2_log": 0.9222205209105991,
+      "R2": 0.8938052756729691,
+      "within_10pct": 31.51891134680809,
+      "within_20pct": 58.11987192315389
+    },
+    "AVM (LightGBM)": {
+      "MAE_NGN": 3001103.4441338545,
+      "MedAE_NGN": 1571273.3519519642,
+      "MAPE_pct": 15.81304328827705,
+      "MdAPE_pct": 12.980268538899326,
+      "R2_log": 0.9529385409517125,
+      "R2": 0.9233079774999785,
+      "within_10pct": 39.75385231138684,
+      "within_20pct": 70.21713027816689
+    }
+  },
+  "by_side": {
+    "Island": {
+      "Area index (desk)": {
+        "MAE_NGN": 4929023.673878062,
+        "MedAE_NGN": 2740000.0,
+        "MAPE_pct": 24.92027674553775,
+        "MdAPE_pct": 19.630484988452658,
+        "R2_log": 0.8773515898015516,
+        "R2": 0.8310612047382681,
+        "within_10pct": 26.837117825853746,
+        "within_20pct": 50.82543655760177
+      },
+      "Comparables": {
+        "MAE_NGN": 4278629.309223818,
+        "MedAE_NGN": 2270000.0,
+        "MAPE_pct": 20.695899589806,
+        "MdAPE_pct": 16.508210890233364,
+        "R2_log": 0.9134645575626243,
+        "R2": 0.8644017997664283,
+        "within_10pct": 31.378508850348652,
+        "within_20pct": 58.41826092138983
+      },
+      "Hedonic": {
+        "MAE_NGN": 3857216.5695239054,
+        "MedAE_NGN": 2221265.5404321104,
+        "MAPE_pct": 19.631223696700268,
+        "MdAPE_pct": 15.944613824867549,
+        "R2_log": 0.9228927523794065,
+        "R2": 0.8930832556804712,
+        "within_10pct": 32.74331008999344,
+        "within_20pct": 60.14065200548304
+      },
+      "AVM (LightGBM)": {
+        "MAE_NGN": 3227589.621773442,
+        "MedAE_NGN": 1711924.813388601,
+        "MAPE_pct": 15.253555785323353,
+        "MdAPE_pct": 12.706032593247961,
+        "R2_log": 0.9524302376660925,
+        "R2": 0.9209606705772709,
+        "within_10pct": 40.54472852970976,
+        "within_20pct": 71.35705345968174
+      }
+    },
+    "Mainland": {
+      "Area index (desk)": {
+        "MAE_NGN": 2375664.376441259,
+        "MedAE_NGN": 1120000.0,
+        "MAPE_pct": 22.00592010872292,
+        "MdAPE_pct": 16.666666666666664,
+        "R2_log": 0.9048817537636563,
+        "R2": 0.8041001704899902,
+        "within_10pct": 33.77999376752883,
+        "within_20pct": 57.05827360548458
+      },
+      "Comparables": {
+        "MAE_NGN": 2414196.0289497017,
+        "MedAE_NGN": 1248095.1857138425,
+        "MAPE_pct": 28.378377359506597,
+        "MdAPE_pct": 18.527918781725887,
+        "R2_log": 0.8628413882129686,
+        "R2": 0.8180817051238813,
+        "within_10pct": 28.607042692427548,
+        "within_20pct": 53.4434403240885
+      },
+      "Hedonic": {
+        "MAE_NGN": 2634950.333608547,
+        "MedAE_NGN": 1464885.0193425026,
+        "MAPE_pct": 26.38976384677062,
+        "MdAPE_pct": 20.949894841628538,
+        "R2_log": 0.8812693040554146,
+        "R2": 0.7996003893279411,
+        "within_10pct": 25.11685883452789,
+        "within_20pct": 47.55375506388283
+      },
+      "AVM (LightGBM)": {
+        "MAE_NGN": 1816867.9892835475,
+        "MedAE_NGN": 989910.652673543,
+        "MAPE_pct": 18.738453326313863,
+        "MdAPE_pct": 14.667957819822917,
+        "R2_log": 0.932471061094003,
+        "R2": 0.902201941700803,
+        "within_10pct": 35.61857276410096,
+        "within_20pct": 64.25677781240262
+      }
+    }
+  },
+  "avm_80pct_interval_coverage": 80.23814288573143,
+  "comparable_search_tiers_fold1": {
+    "hood + ptype + bedrooms": 0.973,
+    "hood + ptype": 0.015,
+    "district + ptype + bedrooms": 0.006,
+    "district + ptype": 0.004,
+    "ptype + bedrooms": 0.002
+  },
+  "lgb_feature_importance_gain_pct": {
+    "hood": 51.2,
+    "bedrooms": 19.1,
+    "district": 11.2,
+    "bathrooms": 5.7,
+    "ptype": 3.9,
+    "serviced": 2.7,
+    "toilets": 1.9,
+    "power": 1.2,
+    "furnished": 0.9,
+    "size_sqm": 0.6,
+    "new_build": 0.3,
+    "estate": 0.3,
+    "pool": 0.3,
+    "bq": 0.2,
+    "prepaid_meter": 0.1,
+    "fitted_kitchen": 0.1,
+    "gym": 0.1,
+    "parking": 0.0,
+    "security": 0.0
+  },
+  "hedonic_premiums_pct": {
+    "serviced": 27.1,
+    "estate": 8.4,
+    "prepaid_meter": 5.2,
+    "pool": 10.0,
+    "gym": 4.6,
+    "fitted_kitchen": 4.9,
+    "furnished": 35.1,
+    "new_build": 11.8,
+    "bq": 5.0,
+    "security": 0.2,
+    "parking": 0.5,
+    "power_24h_vs_public": 25.3,
+    "power_inverter_solar_vs_public": 12.0,
+    "power_generator_vs_public": 7.9
+  }
+}

@@ -1,0 +1,1395 @@
+{
+ "areas": {
+  "lekki": {
+   "lvl": "High",
+   "s": 8,
+   "e": 2,
+   "d": 0.4,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": "Lekki Phase 1 & 2"
+  },
+  "ajah": {
+   "lvl": "High",
+   "s": 7,
+   "e": 6,
+   "d": 0.5,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": "Ajah (especially Addo Road)"
+  },
+  "lekki-ibeju": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 5,
+   "d": 4.7,
+   "crit": [
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "ibeju": {
+   "lvl": "High",
+   "s": 5,
+   "e": 4,
+   "d": 2.5,
+   "crit": [
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "epe": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 32,
+   "d": 7.3,
+   "crit": [
+    "Epe"
+   ],
+   "hot": "Epe"
+  },
+  "ikoyi": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 7,
+   "d": 1.4,
+   "crit": [
+    "Eti-Osa",
+    "Ikoyi"
+   ],
+   "hot": null
+  },
+  "victoria-island": {
+   "lvl": "High",
+   "s": 7,
+   "e": 7,
+   "d": 0.3,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": "Victoria Island"
+  },
+  "eko-atlantic-city": {
+   "lvl": "High",
+   "s": 5,
+   "e": 2,
+   "d": 1.1,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "lagos-island": {
+   "lvl": "High",
+   "s": 5,
+   "e": 8,
+   "d": 0.5,
+   "crit": [
+    "Lagos Island"
+   ],
+   "hot": null
+  },
+  "ikeja": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 32,
+   "d": 6.8,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": "Ikeja (Allen Avenue and Toyin Street)"
+  },
+  "maryland": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 24,
+   "d": 4.1,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "ojodu": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 43,
+   "d": 9.1,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "isheri-north": {
+   "lvl": "High",
+   "s": 6,
+   "e": 3,
+   "d": 10.0,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": "Isheri North and Mile 12"
+  },
+  "isheri": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 14,
+   "d": 10.8,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "magodo": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 32,
+   "d": 6.3,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "gbagada": {
+   "lvl": "High",
+   "s": 5,
+   "e": 4,
+   "d": 2.1,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "ogudu": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 18,
+   "d": 2.1,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "ketu": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 13,
+   "d": 3.1,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": "Ketu"
+  },
+  "kosofe": {
+   "lvl": "High",
+   "s": 5,
+   "e": 2,
+   "d": 1.6,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "ojota": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 28,
+   "d": 3.4,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "yaba": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 11,
+   "d": 2.0,
+   "crit": [],
+   "hot": null
+  },
+  "surulere": {
+   "lvl": "High",
+   "s": 6,
+   "e": 5,
+   "d": 3.3,
+   "crit": [
+    "Surulere"
+   ],
+   "hot": "Surulere (Aguda & Adeniran Ogunsanya)"
+  },
+  "shomolu": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 7,
+   "d": 1.2,
+   "crit": [],
+   "hot": null
+  },
+  "ilupeju": {
+   "lvl": "Low",
+   "s": 0,
+   "e": 33,
+   "d": 4.7,
+   "crit": [],
+   "hot": null
+  },
+  "mushin": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 16,
+   "d": 3.9,
+   "crit": [],
+   "hot": "Mushin & Itire"
+  },
+  "ijesha": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 5,
+   "d": 6.5,
+   "crit": [
+    "Surulere"
+   ],
+   "hot": null
+  },
+  "iganmu": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 4,
+   "d": 2.1,
+   "crit": [],
+   "hot": null
+  },
+  "orile": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 6,
+   "d": 4.0,
+   "crit": [],
+   "hot": null
+  },
+  "isolo": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 9,
+   "d": 7.6,
+   "crit": [],
+   "hot": null
+  },
+  "amuwo-odofin": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 6,
+   "d": 5.8,
+   "crit": [],
+   "hot": null
+  },
+  "ejigbo": {
+   "lvl": "Low",
+   "s": 0,
+   "e": 29,
+   "d": 10.8,
+   "crit": [],
+   "hot": null
+  },
+  "oshodi": {
+   "lvl": "Low",
+   "s": 0,
+   "e": 25,
+   "d": 5.6,
+   "crit": [],
+   "hot": null
+  },
+  "agege": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 40,
+   "d": 12.0,
+   "crit": [
+    "Agege",
+    "Orile-Agege"
+   ],
+   "hot": null
+  },
+  "ipaja": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 41,
+   "d": 15.6,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": "Alimosho (Ipaja/Ayobo)"
+  },
+  "alimosho": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 27,
+   "d": 15.9,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": "Alimosho (Ipaja/Ayobo)"
+  },
+  "ikotun": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 27,
+   "d": 13.6,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "ifako-ijaiye": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 50,
+   "d": 16.4,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "ayobo": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 40,
+   "d": 17.9,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": "Alimosho (Ipaja/Ayobo)"
+  },
+  "idimu": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 35,
+   "d": 12.8,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "egbe": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 24,
+   "d": 12.3,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "ijaiye": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 51,
+   "d": 14.7,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "oke-odo": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 46,
+   "d": 14.0,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "ikorodu": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 37,
+   "d": 2.8,
+   "crit": [
+    "Ikorodu"
+   ],
+   "hot": "Ikorodu"
+  },
+  "ijede": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 20,
+   "d": 0.3,
+   "crit": [
+    "Ikorodu"
+   ],
+   "hot": null
+  },
+  "apapa": {
+   "lvl": "High",
+   "s": 7,
+   "e": 5,
+   "d": 2.2,
+   "crit": [
+    "Apapa"
+   ],
+   "hot": "Apapa"
+  },
+  "ojo": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 8,
+   "d": 7.8,
+   "crit": [
+    "Ojo"
+   ],
+   "hot": null
+  },
+  "badagry": {
+   "lvl": "High",
+   "s": 5,
+   "e": 8,
+   "d": 5.7,
+   "crit": [
+    "Badagry"
+   ],
+   "hot": "Badagry"
+  },
+  "agbara-igbesa": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 8,
+   "d": 13.9,
+   "crit": [
+    "Badagry"
+   ],
+   "hot": null
+  }
+ },
+ "places": {
+  "Banana Island": {
+   "lvl": "High",
+   "s": 6,
+   "e": 2,
+   "d": 0.6,
+   "crit": [
+    "Eti-Osa",
+    "Ikoyi"
+   ],
+   "hot": null
+  },
+  "Parkview Estate": {
+   "lvl": "High",
+   "s": 6,
+   "e": 5,
+   "d": 0.3,
+   "crit": [
+    "Eti-Osa",
+    "Ikoyi"
+   ],
+   "hot": null
+  },
+  "Old Ikoyi": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 9,
+   "d": 1.2,
+   "crit": [
+    "Eti-Osa",
+    "Ikoyi"
+   ],
+   "hot": null
+  },
+  "Dolphin Estate": {
+   "lvl": "High",
+   "s": 6,
+   "e": 4,
+   "d": 0.6,
+   "crit": [
+    "Eti-Osa",
+    "Ikoyi"
+   ],
+   "hot": null
+  },
+  "Osborne Foreshore": {
+   "lvl": "High",
+   "s": 6,
+   "e": 4,
+   "d": 0.3,
+   "crit": [
+    "Eti-Osa",
+    "Ikoyi"
+   ],
+   "hot": null
+  },
+  "Bourdillon": {
+   "lvl": "High",
+   "s": 5,
+   "e": 5,
+   "d": 1.7,
+   "crit": [
+    "Eti-Osa",
+    "Ikoyi"
+   ],
+   "hot": null
+  },
+  "Oniru": {
+   "lvl": "High",
+   "s": 6,
+   "e": 0,
+   "d": 0.8,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "Victoria Island Extension": {
+   "lvl": "High",
+   "s": 6,
+   "e": 5,
+   "d": 0.4,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "Adeola Odeku": {
+   "lvl": "High",
+   "s": 6,
+   "e": 5,
+   "d": 0.1,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "Ahmadu Bello Way": {
+   "lvl": "High",
+   "s": 6,
+   "e": 4,
+   "d": 0.7,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "Lekki Phase 1": {
+   "lvl": "High",
+   "s": 6,
+   "e": 7,
+   "d": 1.6,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": "Lekki Phase 1 & 2"
+  },
+  "Lekki Phase 2": {
+   "lvl": "High",
+   "s": 8,
+   "e": 2,
+   "d": 0.6,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": "Lekki Phase 1 & 2"
+  },
+  "Chevron": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 6,
+   "d": 1.6,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Ikate": {
+   "lvl": "High",
+   "s": 5,
+   "e": 4,
+   "d": 1.8,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Osapa London": {
+   "lvl": "High",
+   "s": 5,
+   "e": 2,
+   "d": 1.2,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Agungi": {
+   "lvl": "High",
+   "s": 5,
+   "e": 3,
+   "d": 1.6,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Igbo Efon": {
+   "lvl": "High",
+   "s": 5,
+   "e": 4,
+   "d": 2.5,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Jakande": {
+   "lvl": "High",
+   "s": 7,
+   "e": 3,
+   "d": 2.3,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": "Chisco, Elf, and Jakande"
+  },
+  "Victoria Garden City (VGC)": {
+   "lvl": "High",
+   "s": 6,
+   "e": 4,
+   "d": 0.6,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Ikota": {
+   "lvl": "High",
+   "s": 5,
+   "e": 5,
+   "d": 2.3,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Orchid Road": {
+   "lvl": "High",
+   "s": 6,
+   "e": 2,
+   "d": 0.3,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Idado": {
+   "lvl": "High",
+   "s": 5,
+   "e": 3,
+   "d": 1.2,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Lekki County Homes": {
+   "lvl": "High",
+   "s": 5,
+   "e": 2,
+   "d": 1.1,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Nicon Town": {
+   "lvl": "High",
+   "s": 5,
+   "e": 4,
+   "d": 1.1,
+   "crit": [
+    "Eti-Osa",
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Sangotedo": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 8,
+   "d": 4.3,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "Abraham Adesanya": {
+   "lvl": "High",
+   "s": 5,
+   "e": 5,
+   "d": 1.9,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "Badore": {
+   "lvl": "High",
+   "s": 6,
+   "e": 4,
+   "d": 0.2,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "Thomas Estate": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 6,
+   "d": 1.0,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "Addo": {
+   "lvl": "High",
+   "s": 7,
+   "e": 4,
+   "d": 2.2,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": "Ajah (especially Addo Road)"
+  },
+  "Ado": {
+   "lvl": "High",
+   "s": 6,
+   "e": 2,
+   "d": 0.9,
+   "crit": [
+    "Eti-Osa"
+   ],
+   "hot": null
+  },
+  "Awoyaya": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 8,
+   "d": 5.1,
+   "crit": [
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Lakowe": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 7,
+   "d": 4.7,
+   "crit": [
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Eleko": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 4,
+   "d": 4.9,
+   "crit": [
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Bogije": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 5,
+   "d": 8.3,
+   "crit": [
+    "Lekki"
+   ],
+   "hot": null
+  },
+  "Marina": {
+   "lvl": "High",
+   "s": 5,
+   "e": 4,
+   "d": 1.4,
+   "crit": [
+    "Lagos Island"
+   ],
+   "hot": null
+  },
+  "Onikan": {
+   "lvl": "High",
+   "s": 5,
+   "e": 5,
+   "d": 1.0,
+   "crit": [
+    "Lagos Island"
+   ],
+   "hot": null
+  },
+  "Obalende": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 6,
+   "d": 1.2,
+   "crit": [
+    "Lagos Island"
+   ],
+   "hot": null
+  },
+  "Ikeja GRA": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 35,
+   "d": 5.3,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Opebi": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 30,
+   "d": 5.1,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Allen Avenue": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 34,
+   "d": 6.7,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": "Ikeja (Allen Avenue and Toyin Street)"
+  },
+  "Alausa": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 31,
+   "d": 6.9,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Oregun": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 29,
+   "d": 5.6,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Adeniyi Jones": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 39,
+   "d": 8.0,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Agidingbi": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 41,
+   "d": 8.0,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Anthony Village": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 29,
+   "d": 3.6,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Mende": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 6,
+   "d": 3.2,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Berger": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 43,
+   "d": 9.1,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Omole Phase 1": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 42,
+   "d": 8.9,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Omole Phase 2": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 39,
+   "d": 9.5,
+   "crit": [
+    "Ikeja"
+   ],
+   "hot": null
+  },
+  "Magodo Phase 1": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 24,
+   "d": 6.6,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "Magodo GRA Phase 2": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 37,
+   "d": 7.0,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "Gbagada Phase 1": {
+   "lvl": "High",
+   "s": 5,
+   "e": 4,
+   "d": 2.1,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "Gbagada Phase 2": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 11,
+   "d": 1.7,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "Ifako-Gbagada": {
+   "lvl": "High",
+   "s": 5,
+   "e": 2,
+   "d": 1.6,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "Ogudu GRA": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 22,
+   "d": 2.3,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "Sabo": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 8,
+   "d": 1.7,
+   "crit": [],
+   "hot": null
+  },
+  "Akoka": {
+   "lvl": "High",
+   "s": 5,
+   "e": 2,
+   "d": 0.5,
+   "crit": [],
+   "hot": null
+  },
+  "Alagomeji": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 8,
+   "d": 1.6,
+   "crit": [],
+   "hot": null
+  },
+  "Onike": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 9,
+   "d": 1.0,
+   "crit": [],
+   "hot": null
+  },
+  "Jibowu": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 9,
+   "d": 2.3,
+   "crit": [],
+   "hot": null
+  },
+  "Adelabu": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 6,
+   "d": 4.4,
+   "crit": [
+    "Surulere"
+   ],
+   "hot": null
+  },
+  "Bode Thomas": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 10,
+   "d": 2.0,
+   "crit": [
+    "Surulere"
+   ],
+   "hot": null
+  },
+  "Aguda": {
+   "lvl": "High",
+   "s": 6,
+   "e": 4,
+   "d": 4.7,
+   "crit": [
+    "Surulere"
+   ],
+   "hot": "Surulere (Aguda & Adeniran Ogunsanya)"
+  },
+  "Ogunlana Drive": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 8,
+   "d": 4.1,
+   "crit": [
+    "Surulere"
+   ],
+   "hot": null
+  },
+  "Masha": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 8,
+   "d": 4.6,
+   "crit": [
+    "Surulere"
+   ],
+   "hot": null
+  },
+  "Bariga": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 11,
+   "d": 1.6,
+   "crit": [],
+   "hot": null
+  },
+  "Palmgrove": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 20,
+   "d": 3.0,
+   "crit": [],
+   "hot": null
+  },
+  "Okota": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 4,
+   "d": 8.2,
+   "crit": [],
+   "hot": null
+  },
+  "Ago Palace Way": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 5,
+   "d": 9.0,
+   "crit": [],
+   "hot": null
+  },
+  "Ajao Estate": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 12,
+   "d": 7.5,
+   "crit": [],
+   "hot": null
+  },
+  "Festac Town": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 10,
+   "d": 8.3,
+   "crit": [],
+   "hot": null
+  },
+  "Mile 2": {
+   "lvl": "Medium",
+   "s": 3,
+   "e": 5,
+   "d": 7.4,
+   "crit": [],
+   "hot": null
+  },
+  "Satellite Town": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 6,
+   "d": 6.1,
+   "crit": [],
+   "hot": null
+  },
+  "Egbeda": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 41,
+   "d": 12.8,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "Akowonjo": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 45,
+   "d": 11.2,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "Iyana Ipaja": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 36,
+   "d": 12.9,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "Dopemu": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 45,
+   "d": 11.3,
+   "crit": [
+    "Agege",
+    "Orile-Agege"
+   ],
+   "hot": null
+  },
+  "Orile Agege": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 47,
+   "d": 11.9,
+   "crit": [
+    "Agege",
+    "Orile-Agege"
+   ],
+   "hot": null
+  },
+  "Oko Oba": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 42,
+   "d": 13.0,
+   "crit": [
+    "Agege",
+    "Orile-Agege"
+   ],
+   "hot": null
+  },
+  "Igando": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 20,
+   "d": 16.9,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "Ebute": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 11,
+   "d": 0.4,
+   "crit": [
+    "Ikorodu"
+   ],
+   "hot": null
+  },
+  "Igbogbo": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 26,
+   "d": 3.3,
+   "crit": [
+    "Ikorodu"
+   ],
+   "hot": null
+  },
+  "Agric": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 10,
+   "d": 2.0,
+   "crit": [
+    "Ikorodu"
+   ],
+   "hot": null
+  },
+  "Mile 12": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 17,
+   "d": 4.3,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": "Isheri North and Mile 12"
+  },
+  "Ikosi": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 3,
+   "d": 3.3,
+   "crit": [
+    "Kosofe"
+   ],
+   "hot": null
+  },
+  "Idi-Araba": {
+   "lvl": "Low",
+   "s": 2,
+   "e": 9,
+   "d": 4.3,
+   "crit": [],
+   "hot": null
+  },
+  "Papa Ajao": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 19,
+   "d": 4.9,
+   "crit": [],
+   "hot": null
+  },
+  "Apapa GRA": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 6,
+   "d": 2.7,
+   "crit": [
+    "Apapa"
+   ],
+   "hot": null
+  },
+  "Ogba": {
+   "lvl": "Low",
+   "s": 1,
+   "e": 47,
+   "d": 10.0,
+   "crit": [
+    "Alimosho"
+   ],
+   "hot": null
+  },
+  "Alaba": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 4,
+   "d": 7.5,
+   "crit": [
+    "Ojo"
+   ],
+   "hot": null
+  },
+  "LASU Road": {
+   "lvl": "Medium",
+   "s": 4,
+   "e": 4,
+   "d": 11.9,
+   "crit": [
+    "Ojo"
+   ],
+   "hot": null
+  }
+ },
+ "asof": "Dec 2026",
+ "src": [
+  {
+   "n": "Lagos State Government, Critical Risk Areas (14–21 Jun 2026), citing the Federal Ministry of Environment flood prediction",
+   "u": "https://www.channelstv.com/2026/06/15/lagos-alerts-residents-to-heavy-rainfall-flash-floods-rising-water-levels/"
+  },
+  {
+   "n": "Pulse Nigeria, Lagos high-risk neighbourhoods, 27 Apr 2026 (citing NIHSA 2026 Annual Flood Outlook and Lagos Ministry of Environment)",
+   "u": "https://www.pulse.ng/story/worst-areas-lagos-flood-2026-list-2026042711193865618"
+  },
+  {
+   "n": "NIHSA 2026 Annual Flood Outlook: Lagos among 33 states at high flood risk",
+   "u": "https://www.thisdaylive.com/2026/04/16/fg-unveils-2026-outlook-14000-communities-across-266-lgas-in-33-states-face-high-flood-risk/"
+  },
+  {
+   "n": "Ground height: Copernicus DEM 90 m via Open-Meteo",
+   "u": "https://open-meteo.com/en/docs/elevation-api"
+  },
+  {
+   "n": "Distance to lagoon or sea: OpenStreetMap lagoons and Natural Earth coastline",
+   "u": "https://www.openstreetmap.org/"
+  }
+ ]
+}

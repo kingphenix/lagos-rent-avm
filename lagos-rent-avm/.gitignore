@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+site/src/body_v7.html
+site/src/app_v7.js
+site/tests/*.png

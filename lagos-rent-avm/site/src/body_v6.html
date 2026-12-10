@@ -1,0 +1,207 @@
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#value"><i></i>Lagos Rent AVM</a>
+    <nav class="nav" aria-label="Pages">
+      <a href="#value" data-p="value">Valuation</a>
+      <a href="#location" data-p="location">Location</a>
+      <a href="#market" data-p="market">Market</a>
+      <a href="#areas" data-p="areas">Areas</a>
+      <a href="#accuracy" data-p="accuracy">Accuracy</a>
+      <a href="#drivers" data-p="drivers">Drivers</a>
+      <a href="#method" data-p="method">Method</a>
+    </nav>
+  </header>
+  <div class="banner"><span class="tag">Synthetic</span><span>The model is trained on synthetic listings calibrated to the Nigeria Property Centre index for all 48 Lagos areas. Use it to try the method, not to price a real property.</span></div>
+
+  <!-- ============ VALUATION ============ -->
+  <main class="page" id="p-value">
+    <div class="ph"><div class="lbl">Valuation</div><h1>Value a Lagos home</h1><p>Search an area, describe the property and choose why you need the valuation. Each purpose uses its own basis of value.</p></div>
+    <div class="f" style="margin-bottom:22px"><span class="lbl">Purpose of valuation</span>
+      <div class="purpose" id="purpose" role="group" aria-label="Purpose of valuation">
+        <button type="button" aria-pressed="true" data-v="rent"><b>Rent</b><span>Market rent</span></button>
+        <button type="button" aria-pressed="false" data-v="sale"><b>Sale / purchase</b><span>Market value</span></button>
+        <button type="button" aria-pressed="false" data-v="mortgage"><b>Mortgage</b><span>Market and forced-sale value</span></button>
+        <button type="button" aria-pressed="false" data-v="insurance"><b>Insurance</b><span>Reinstatement cost</span></button>
+        <button type="button" aria-pressed="false" data-v="investment"><b>Investment</b><span>Yield and income</span></button>
+      </div></div>
+    <div class="est">
+      <form class="cell" id="estForm" autocomplete="off" novalidate>
+        <div class="search">
+          <label class="lbl" for="q" style="display:block;margin-bottom:8px">Area or place</label>
+          <div class="sbox">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="var(--ink)" stroke-width="1.6"/><line x1="12.8" y1="12.8" x2="17.5" y2="17.5" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <input id="q" type="text" placeholder="Search an area or place: Banana Island, Yaba…" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list">
+            <span class="z" id="qz"></span>
+          </div>
+          <div class="sugg" id="sugg" role="listbox" hidden></div>
+        </div>
+        <div class="fields">
+          <div class="frow">
+            <div class="f"><label class="lbl" for="ptype">Property type</label>
+              <select id="ptype"><option>Flat</option><option>Mini Flat</option><option>Self Contain</option><option>Bungalow</option><option>Terraced Duplex</option><option>Semi-detached Duplex</option><option>Detached Duplex</option></select></div>
+            <div class="f"><span class="lbl" id="bedL">Bedrooms</span><div class="step" role="group" aria-labelledby="bedL"><button type="button" id="bedM" aria-label="Fewer bedrooms">−</button><output id="bedV">3</output><button type="button" id="bedP" aria-label="More bedrooms">+</button></div></div>
+            <div class="f"><span class="lbl" id="bathL">Bathrooms</span><div class="step" role="group" aria-labelledby="bathL"><button type="button" id="bathM" aria-label="Fewer bathrooms">−</button><output id="bathV">4</output><button type="button" id="bathP" aria-label="More bathrooms">+</button></div></div>
+          </div>
+          <div class="frow">
+            <div class="f"><label class="lbl" for="size">Floor area, sqm</label><input id="size" type="number" min="15" max="3000" step="1" placeholder="Optional" inputmode="numeric"></div>
+            <div class="f" id="adjF" hidden><label class="lbl" for="adj" id="adjL">Location adjustment, %</label><input id="adj" type="number" min="-60" max="300" step="5" value="0" inputmode="numeric"></div>
+            <div class="f pf" data-for="mortgage"><label class="lbl" for="fsv">Forced-sale value, % of MV</label><input id="fsv" type="number" min="40" max="95" step="1" value="70" inputmode="numeric"></div>
+            <div class="f pf" data-for="mortgage"><label class="lbl" for="ltv">Loan to value, %</label><input id="ltv" type="number" min="10" max="95" step="1" value="60" inputmode="numeric"></div>
+            <div class="f pf" data-for="insurance"><label class="lbl" for="spec">Build specification</label><select id="spec"><option value="450000">Standard</option><option value="650000" selected>Good</option><option value="950000">Luxury</option></select></div>
+            <div class="f pf" data-for="insurance"><label class="lbl" for="rate">Build cost, ₦ per sqm</label><input id="rate" type="number" min="50000" max="5000000" step="10000" value="650000" inputmode="numeric"></div>
+            <div class="f pf" data-for="investment"><label class="lbl" for="outg">Outgoings and voids, % of rent</label><input id="outg" type="number" min="0" max="60" step="1" value="15" inputmode="numeric"></div>
+            <div class="f pf" data-for="investment"><label class="lbl" for="price">Asking price, ₦m</label><input id="price" type="number" min="1" max="100000" step="0.1" placeholder="Optional" inputmode="decimal"></div>
+          </div>
+          <div class="f"><span class="lbl">Power supply</span>
+            <div class="seg wide" id="power" role="group" aria-label="Power supply"><button type="button" aria-pressed="true" data-v="24h"><i></i>24h power</button><button type="button" aria-pressed="false" data-v="inverter_solar"><i></i>Inverter / solar</button><button type="button" aria-pressed="false" data-v="generator"><i></i>Generator</button><button type="button" aria-pressed="false" data-v="public_only"><i></i>Public only</button></div></div>
+          <div class="f"><span class="lbl">Amenities</span><div class="chips" id="amen"></div></div>
+          <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><button class="go" id="go" type="submit" disabled>Loading model…</button><span class="small" id="goNote">The figure updates as you change any field.</span></div>
+        </div>
+      </form>
+      <div class="result" id="result" aria-live="polite">
+        <div class="lbl" id="rHead">Market rent</div>
+        <div class="big num" id="rBig">–</div>
+        <div class="desc" id="rSub"></div>
+        <div class="rng" id="rRng">
+          <div class="rbar"><div class="trk"></div><div class="band" id="rBand"></div><div class="npc" id="rNpc"></div><div class="mid" id="rMid"></div></div>
+          <div class="rlab"><span id="rLo"></span><span id="rHi"></span></div>
+        </div>
+        <div class="facts" id="facts"></div>
+        <div class="basis" id="basis"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ LOCATION ============ -->
+  <main class="page" id="p-location" hidden>
+    <div class="ph"><div class="lbl">Location analysis</div><h1 id="locTitle">Location analysis</h1><p>How an area or place compares across Lagos on price, yield, demand, momentum and depth of market. Search below or pick one on the Valuation page.</p></div>
+    <div class="search" style="max-width:560px;margin-bottom:26px">
+      <label class="lbl" for="lq" style="display:block;margin-bottom:8px">Area or place</label>
+      <div class="sbox"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="var(--ink)" stroke-width="1.6"/><line x1="12.8" y1="12.8" x2="17.5" y2="17.5" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <input id="lq" type="text" placeholder="Search an area or place" role="combobox" aria-expanded="false" aria-controls="lsugg" aria-autocomplete="list"><span class="z" id="lqz"></span></div>
+      <div class="sugg" id="lsugg" role="listbox" hidden></div>
+    </div>
+    <div id="locBody"></div>
+  </main>
+
+  <!-- ============ MARKET ============ -->
+  <main class="page" id="p-market" hidden>
+    <div class="ph"><div class="lbl">Market analysis</div><h1>The Lagos residential market</h1><p>Prices, momentum, demand against supply, and what people can afford. Index figures are from October 2026, and demand covers 28 Oct to 26 Nov 2026.</p></div>
+    <section id="mxSec" style="margin-top:8px;padding-top:0;border-top:0"><div class="sh"><div class="t"><h2>Nigeria today</h2><p id="mxStamp">Exchange rate, oil and the economy.</p></div></div>
+      <div class="mxgrid" id="mxGrid"></div>
+      <h3 style="margin-top:26px">What it means for Lagos property</h3><ul class="plain" id="mxRead" style="margin-top:10px"></ul></section>
+    <section style="margin-top:28px"><h2>Lagos housing</h2><p class="small" style="margin-top:4px">Nigeria Property Centre figures for Lagos.</p></section>
+    <div class="kv kv4" id="mkKpis"></div>
+    <section><div class="sh"><div class="t"><h2>Where demand outruns supply</h2><p>Each dot is an area. Further right means pricier, higher up means more searches per live rent listing (national average = 100). Dot size shows how many listings it has.</p></div>
+      <div class="seg" id="mkMode" role="group" aria-label="Market"><button aria-pressed="true" data-m="rent"><i></i>Rent</button><button aria-pressed="false" data-m="sale"><i></i>Sale</button></div></div>
+      <svg class="chart" id="mkScatter" role="img" aria-label="Demand pressure against price by area"></svg>
+      <p class="note">Top left are affordable areas where homes are scarce for the searches they get. Bottom right are pricey areas with plenty of stock.</p></section>
+    <div class="grid2">
+      <section class="cell"><h2>Most competitive areas</h2><p class="small" style="margin-top:6px">Searches per live listing, rent. A higher figure means a tighter market.</p><div class="tw" style="margin-top:12px"><table id="mkComp"></table></div></section>
+      <section class="cell"><h2>Momentum</h2><p class="small" style="margin-top:6px">Change in median asking rent on the previous month, October 2026. Areas with 100+ listings.</p><svg class="chart" id="mkMom" role="img" aria-label="Monthly rent change by area" style="margin-top:12px"></svg></section>
+    </div>
+    <section><h2>Budgets against asking rents</h2><p class="small" style="margin-top:6px">What people searching NPC set as their maximum, and what people asking agents to find a home said they could pay, against the asking median. Q3 2026.</p><div class="tw" style="margin-top:12px"><table id="mkAfford"></table></div></section>
+    <div class="grid2">
+      <section class="cell"><h2>What people want vs what's listed</h2><p class="small" style="margin-top:6px">Share of Lagos searches for each bedroom count minus share of listings offering it, in percentage points.</p><svg class="chart" id="mkBeds" role="img" aria-label="Bedroom mismatch" style="margin-top:12px"></svg></section>
+      <section class="cell"><h2>Island vs Mainland</h2><p class="small" style="margin-top:6px">Listing-weighted figures across the areas NPC publishes.</p><div class="tw" style="margin-top:12px"><table id="mkSides"></table></div>
+        <h3 style="margin-top:24px">Gross yield by zone</h3><svg class="chart" id="mkYield" role="img" aria-label="Yield by zone" style="margin-top:8px"></svg></section>
+    </div>
+    <p class="note">Sources: Nigeria Property Centre Rent Index and House Price Index (Oct 2026), Demand vs Supply (28 Oct–26 Nov 2026), Affordability Gap, Diaspora Demand Index and Time to Let and Sell Index (Q3 2026). All are CC BY 4.0. Time to let and sell is the Nigeria-wide figure because NPC doesn't publish one for Lagos alone.</p>
+  </main>
+
+  <!-- ============ AREAS ============ -->
+  <main class="page" id="p-areas" hidden>
+    <div class="ph"><div class="lbl">Areas</div><h1>All 48 Lagos areas</h1><p>Median yearly rent, sale price and gross yield for each area NPC tracks. Select an area to see its figures by bedroom count and the places within it.</p></div>
+    <div class="kv kv4" id="areaKpis"></div>
+    <div class="toolbar">
+      <div class="sbox sm"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="var(--ink)" stroke-width="1.6"/><line x1="12.8" y1="12.8" x2="17.5" y2="17.5" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/></svg><label for="aq" class="sr">Filter areas</label><input id="aq" type="text" placeholder="Filter areas or places"></div>
+      <div class="seg" id="aSide" role="group" aria-label="Side"><button aria-pressed="true" data-s="all"><i></i>All</button><button aria-pressed="false" data-s="Island"><i></i>Island</button><button aria-pressed="false" data-s="Mainland"><i></i>Mainland</button></div>
+      <div class="seg" id="aSort" role="group" aria-label="Sort by"><button aria-pressed="true" data-o="rent"><i></i>Rent</button><button aria-pressed="false" data-o="sale"><i></i>Price</button><button aria-pressed="false" data-o="yield"><i></i>Yield</button><button aria-pressed="false" data-o="listings"><i></i>Listings</button></div>
+    </div>
+    <div class="areas">
+      <div class="tw"><table class="loc" id="tblAreas"></table></div>
+      <aside class="detail" id="areaDetail"></aside>
+    </div>
+    <p class="note">Places within an area (for example Banana Island in Ikoyi) are our own grouping. NPC publishes no separate figures for them, so they use their parent area's figures plus any location adjustment you set on the Valuation page. Source: Nigeria Property Centre Rent Index and House Price Index, October 2026 release (CC BY 4.0). An <span class="tag q">imputed</span> area has no NPC rent figure, so its rent comes from its sale price times its zone's yield, or from the zone median. Zones and Island/Mainland groupings are ours.</p>
+  </main>
+
+  <!-- ============ ACCURACY ============ -->
+  <main class="page" id="p-accuracy" hidden>
+    <div class="ph"><div class="lbl">Accuracy</div><h1>How the AVM compares with traditional valuation</h1><p>Four methods valued the same synthetic listings, each with models that never saw the listing. The numbers come from five-fold cross-validation.</p></div>
+    <div class="hero2">
+      <div><div class="lbl">AVM average error</div><div class="big num" id="heroBig"></div></div>
+      <div class="ladder" id="ladder"></div>
+    </div>
+    <section><h2>All four methods</h2><div class="tw" style="margin-top:14px"><table id="tblModels"></table></div>
+      <h3 style="margin-top:30px">How the errors spread</h3><p class="small" style="margin-top:4px">Lines run from the 10th to the 90th percentile of error, bars cover the middle half, and the tick marks the median. The scale is logarithmic.</p>
+      <svg class="chart" id="spread" role="img" aria-label="Error distribution by model"></svg></section>
+    <section><div class="sh"><div class="t"><h2>Island vs Mainland</h2><p>Thin Mainland areas are where comparables struggle and the model helps most.</p></div>
+      <div class="seg" id="sideMetric" role="group" aria-label="Metric"><button aria-pressed="true" data-m="MAPE_pct"><i></i>Avg error</button><button aria-pressed="false" data-m="within_20pct"><i></i>Within 20%</button></div></div>
+      <svg class="chart" id="sideChart" role="img" aria-label="Accuracy by side"></svg>
+      <div class="legend"><span><i style="background:var(--ink)"></i>Island</span><span><i style="background:var(--patina)"></i>Mainland</span></div></section>
+    <section><div class="sh"><div class="t"><h2>Estimate vs asking rent</h2><p>800 sampled listings. Patina dots are within 20% of the asking rent. Both axes are logarithmic, in ₦ millions a year.</p></div>
+      <div class="controls"><div class="seg" id="scModel" role="group" aria-label="Model"><button aria-pressed="false" data-k="0"><i></i>Area index</button><button aria-pressed="false" data-k="1"><i></i>Comparables</button><button aria-pressed="false" data-k="2"><i></i>Hedonic</button><button aria-pressed="true" data-k="3"><i></i>AVM</button></div>
+      <div class="seg" id="scRange" role="group" aria-label="Range"><button aria-pressed="false" data-r="1"><i></i>80% range</button></div></div></div>
+      <svg class="chart" id="sc" role="img" aria-label="Estimate versus asking rent"></svg><p class="note" id="scNote"></p></section>
+    <section><h2>Confidence ranges</h2><p class="small" style="margin-top:4px">Each estimate has a low and high figure meant to contain the true rent 80% of the time.</p>
+      <div class="meter" style="margin-top:16px"><div class="bar"><div class="fill" id="covFill"></div><div class="goal" style="left:80%"></div></div><div class="small mono">0%<span style="float:right">100%</span></div></div>
+      <div class="kv"><div><span class="lbl">Coverage</span><span class="big2 num" id="cov"></span><span class="small">target 80%</span></div><div><span class="lbl">Typical range width</span><span class="big2 num" id="wid"></span><span class="small">around the estimate</span></div><div><span class="lbl">Method</span><span class="big2" style="font-size:28px;padding-top:8px">Conformal</span><span class="small">quantile models</span></div></div></section>
+  </main>
+
+  <!-- ============ DRIVERS ============ -->
+  <main class="page" id="p-drivers" hidden>
+    <div class="ph"><div class="lbl">Drivers</div><h1>What moves a Lagos rent</h1><p>Amenity and power premiums, what the AVM relies on, and how rents climb with bedrooms.</p></div>
+    <div class="grid2">
+      <section class="cell"><h2>Amenity and power premiums</h2><p class="small" style="margin-top:6px">Premiums the hedonic regression found, holding everything else equal. The tick marks the premium planted in the synthetic data. Power is compared with public supply only.</p><svg class="chart" id="prem" role="img" aria-label="Premiums" style="margin-top:14px"></svg></section>
+      <section class="cell"><h2>Feature importance</h2><p class="small" style="margin-top:6px">Each feature's share of the AVM's total gain.</p><svg class="chart" id="imp" role="img" aria-label="Feature importance" style="margin-top:14px"></svg></section>
+    </div>
+    <div class="grid2">
+      <section class="cell"><div class="sh" style="margin-bottom:10px"><div class="t"><h2>Rent by bedrooms, Lagos</h2></div><div class="seg" id="bedCls" role="group" aria-label="Class"><button aria-pressed="true" data-c="flat"><i></i>Flats</button><button aria-pressed="false" data-c="house"><i></i>Houses</button></div></div>
+        <svg class="chart" id="beds" role="img" aria-label="Rent by bedrooms"></svg>
+        <div class="legend"><span><i style="background:var(--ink)"></i>NPC index</span><span><i style="background:var(--gray-2)"></i>Synthetic</span></div></section>
+      <section class="cell"><h2>Listing mix</h2><p class="small" style="margin-top:6px">Count and median rent by type, as parsed from listing titles.</p><div class="tw" style="margin-top:14px"><table id="tblTypes"></table></div></section>
+    </div>
+  </main>
+
+  <!-- ============ METHOD ============ -->
+  <main class="page" id="p-method" hidden>
+    <div class="ph"><div class="lbl">Method</div><h1>How it works</h1></div>
+    <section><h2>Pipeline</h2>
+      <div class="steps" style="margin-top:16px">
+        <div><h3>Calibrate</h3><p>Reads NPC's published rent and sale medians for 48 areas, by flats or houses and bedroom count. Builds 480 target cells.</p></div>
+        <div><h3>Clean</h3><p>Turns "₦290,000 per month" and "N3.5m/year" into annual naira. Removes duplicates, short-lets and typos.</p></div>
+        <div><h3>Extract</h3><p>Reads property type, amenities and power supply (24h, inverter or solar, generator, public only) from listing text.</p></div>
+        <div><h3>Value</h3><p>LightGBM estimates market rent with a conformal 80% range. Each valuation purpose then applies its own basis of value.</p></div>
+      </div></section>
+    <section><h2>Bases of value by purpose</h2>
+      <div class="tw" style="margin-top:14px"><table class="defs">
+        <thead><tr><th>Purpose</th><th>Basis of value</th><th>How it's worked out here</th></tr></thead>
+        <tbody>
+          <tr><td class="l">Rent</td><td class="l">Market rent</td><td class="l wrapc">AVM estimate of yearly asking rent, with an 80% range.</td></tr>
+          <tr><td class="l">Sale / purchase</td><td class="l">Market value</td><td class="l wrapc">Income approach: market rent divided by the gross yield for the same area, class and bedrooms (NPC rent ÷ NPC price). It's equivalent to the NPC sale median adjusted by how far this home's rent sits above or below the area median.</td></tr>
+          <tr><td class="l">Mortgage</td><td class="l">Market value and forced-sale value</td><td class="l wrapc">Forced-sale value is a set share of market value, 70% by default (an assumption you can change). The indicative loan applies your loan-to-value to the forced-sale value, as many Nigerian lenders do.</td></tr>
+          <tr><td class="l">Insurance</td><td class="l">Reinstatement cost</td><td class="l wrapc">The cost to rebuild, not market value. It's floor area × build cost per sqm, plus 12.5% professional fees and 5% demolition and debris removal. Land is excluded. Build costs are assumptions you can edit.</td></tr>
+          <tr><td class="l">Investment</td><td class="l">Investment value</td><td class="l wrapc">Gross and net yield on market value or your asking price, after the outgoings and voids you set.</td></tr>
+        </tbody></table></div>
+      <p class="note">These follow the usual bases of value in Nigerian valuation practice, simplified for an automated estimate. A formal valuation for lending, insurance or court needs a registered valuer (ESVARBON).</p></section>
+    <div class="grid2">
+      <section class="cell"><h2>Before trusting this</h2><ul class="plain" style="margin-top:12px">
+        <li>Train on real listings. NPC's terms ban collecting listings automatically without consent, so the next step is a data licence or a dataset you can use.</li>
+        <li>Asking rent and price are not achieved figures.</li>
+        <li>Build costs, forced-sale share and outgoings are placeholder assumptions. Replace them with current quantity-surveyor and lender figures.</li>
+        <li>The strongest benchmark is valuer reports for the same properties.</li></ul></section>
+      <section class="cell"><h2>Files</h2><div class="files">
+        <div>avm.py<span>Cleaning, features, four models, evaluation</span></div>
+        <div>build_cells.py<span>480 calibration cells from the NPC index</span></div>
+        <div>make_synthetic_data.py<span>Synthetic listings for all 48 areas</span></div>
+        <div>export_model.py<span>Exports the model for this site</span></div>
+        <div>data/npc_lagos_index_2026-10.json<span>Raw NPC index figures, rent and sale</span></div>
+        <div>RESULTS.md<span>Written results summary</span></div></div></section>
+    </div>
+  </main>
+
+  <footer>
+    <div>Index figures: <a href="https://nigeriapropertycentre.com/market-trends/average-prices" target="_blank" rel="noopener">Nigeria Property Centre Rent Index and House Price Index, October 2026 release</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Reformatted, with zones and imputed figures added.</div>
+    <div>Listings, model estimates and premiums come from synthetic data and describe the method, not the Lagos market.</div>
+  </footer>
+</div>

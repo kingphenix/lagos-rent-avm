@@ -148,7 +148,7 @@ ul.plain li{margin:0 0 10px;line-height:1.55}
 @media(max-width:600px){.lform .frow{grid-template-columns:1fr}.lform .frow .f{grid-column:auto!important}.lgrid{grid-template-columns:1fr}}
 '''
 style=open('style_v2.css.part').read().replace('</style>',open('extra_v3.css').read()+css+open('mk/modern.css').read()+open('mk/theme.css').read()+open('mk/map.css').read()+'</style>')
-head='<title>Lagos Rent AVM</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,400&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">\n'
+head='<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n<title>Lagos Rent AVM</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,400&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">\n'
 exec(open('mk/land_js.py').read())
 exec(open('mk/modern_js.py').read())
 M=srep
@@ -156,5 +156,5 @@ exec(open('mk/map_js.py').read())
 exec(open('mk/flood_js.py').read())
 exec(open('mk/comm_js.py').read())
 open('app_v7.js','w').write(s)
-open('../dist/lagos-rent-avm.html','w').write(head+style+open('body_v7.html').read()+'<script>\n'+s.replace('__DATA__',open('sitedata8.json').read())+'\n</script>\n')
+open('../dist/lagos-rent-avm.html','w').write(head+style+'</head>\n<body>\n'+open('body_v7.html').read()+'<script>\n'+s.replace('__DATA__',open('sitedata8.json').read())+'\n</script>\n</body>\n</html>\n')
 print('built')

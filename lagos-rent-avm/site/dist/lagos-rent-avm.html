@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lagos Rent AVM</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -573,6 +578,30 @@ footer{border-top:1px solid var(--rule);margin-top:24px;padding-top:24px}
 .areas th,.areas td{padding-inline:8px}
 @media (max-width:760px){.tick .lead{display:none}}
 
+/* mobile responsiveness */
+html,body{overflow-x:clip}
+@media (max-width:760px){
+  body{background-attachment:scroll}
+  .f select,.f input[type=number],.f input[type=text],.f input[type=url],.sbox input,.sbox.sm input{font-size:16px}
+  .nav{-webkit-overflow-scrolling:touch;scroll-padding-inline:4px}
+  .big{font-size:clamp(48px,13vw,88px)}
+  .result .big{font-size:clamp(44px,12vw,76px)}
+  .result,.detail,.lform,.lcard{border-radius:16px}
+  .result,.detail{padding:18px}
+  .kv{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .kv .big2{font-size:clamp(26px,7vw,34px)}
+  .purpose button{padding:10px 10px 10px 24px}
+  .purpose button::before{left:10px;top:16px}
+  .repb .go,.repb .btn2{flex:1 1 140px}
+}
+@media (max-width:480px){
+  .wrap{padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px))}
+  .frow,.steps,.mxgrid,.lbar{grid-template-columns:minmax(0,1fr)}
+  .purpose{grid-template-columns:minmax(0,1fr)}
+  .purpose button:last-child{grid-column:auto}
+  .go,.btn2{width:100%}
+}
+
 /* ---------------- Lagos map ---------------- */
 :root{--map-sea:oklch(90.5% 0.03 205);--map-land:oklch(97.2% 0.012 95);--map-grid:oklch(23% 0.035 168 / .05);--map-edge:oklch(60% 0.03 190 / .55);--map-out:oklch(93.8% 0.012 95)}
 .lmap{position:relative;margin-top:14px;border:1px solid var(--rule);border-radius:18px;overflow:hidden;aspect-ratio:16/9;max-height:520px;width:100%;max-width:100%;background:var(--map-sea);box-shadow:var(--lift-1);touch-action:pan-y}
@@ -626,7 +655,10 @@ footer{border-top:1px solid var(--rule);margin-top:24px;padding-top:24px}
 .areas th.rg,.areas td.rg{display:none}
 .purpose{grid-template-columns:repeat(6,minmax(0,1fr))}
 @media (max-width:760px){.purpose{grid-template-columns:repeat(2,minmax(0,1fr))}.purpose button:last-child{grid-column:auto}}
-</style><div class="wrap">
+</style>
+</head>
+<body>
+<div class="wrap">
   <header class="top">
     <a class="mark" href="#value" aria-label="Lagos Rent AVM"><i></i>Lagos Rent <b>AVM</b></a>
     <nav class="nav" aria-label="Pages">
@@ -1662,3 +1694,5 @@ function drawLagosMap(sel,isSub,gq){const box=document.getElementById("lmap");if
 route();let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>drawPage((location.hash||"#value").slice(1)),120)});
 
 </script>
+</body>
+</html>
